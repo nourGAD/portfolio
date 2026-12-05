@@ -349,6 +349,27 @@
   .cert-cols{align-items:start;}
   @media(min-width:961px){.tool.feature{grid-column:span 2;}}
 
+  /* ===== RECOGNITION ===== */
+  .rec-feature{background:var(--navy-950);color:#fff;border-radius:6px;padding:36px 40px;margin:0 0 24px;position:relative;overflow:hidden;}
+  .rec-feature::before{content:"\201C";position:absolute;right:28px;top:-26px;font:700 11rem/1 'Space Grotesk',serif;color:rgba(242,166,75,0.18);}
+  .rec-feature blockquote{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.15rem,2.2vw,1.45rem);line-height:1.45;font-weight:500;max-width:860px;position:relative;}
+  .rec-feature figcaption{margin-top:18px;display:flex;flex-direction:column;gap:2px;}
+  .rec-feature figcaption strong{color:var(--amber);font-size:0.95rem;}
+  .rec-feature figcaption span{color:var(--slate-300);font-family:'IBM Plex Mono',monospace;font-size:0.76rem;}
+  @media(max-width:640px){.rec-feature{padding:26px 22px;}}
+  .awards{display:flex;gap:16px;align-items:center;background:#FFF7EC;border:1px solid #F3D9B5;border-radius:6px;padding:18px 22px;margin-bottom:24px;}
+  .awards strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:1.02rem;color:var(--navy-900);}
+  .awards span{font-size:0.88rem;color:var(--ink-soft);}
+  .award-badge{flex:none;width:44px;height:44px;border-radius:50%;background:var(--amber);display:grid;place-items:center;}
+  .award-badge svg{width:24px;height:24px;stroke:var(--navy-950);fill:none;stroke-width:1.8;stroke-linejoin:round;}
+  .rec-grid{columns:3 280px;column-gap:20px;}
+  .rec-card{break-inside:avoid;background:#fff;border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:6px;padding:20px 22px;margin:0 0 20px;}
+  .rec-kind{display:block;font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber-ink);margin-bottom:10px;}
+  .rec-card blockquote{color:var(--ink);font-size:0.93rem;line-height:1.6;}
+  .rec-card figcaption{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:1px;}
+  .rec-card figcaption strong{font-size:0.86rem;color:var(--navy-900);}
+  .rec-card figcaption span{font-size:0.76rem;color:var(--ink-soft);}
+
   /* ===== CONTACT ===== */
   .contact{background:var(--navy-950);color:#fff;}
   .contact .section-head .eyebrow{color:var(--amber-soft);}
@@ -394,6 +415,7 @@
       <li><a href="#apps">Apps</a></li>
       <li><a href="#tools">Tools</a></li>
       <li><a href="#projects">Delivery</a></li>
+      <li><a href="#recognition">Recognition</a></li>
       <li><a href="#learning">Learning</a></li>
       <li><a href="#contact" class="cv">Get in touch</a></li>
     </ul>
@@ -795,7 +817,7 @@
         </div>
         <h3>RBS Site Script Generator</h3>
         <p>Guided, step-by-step tool that turns site data — nodes, interfaces, VLANs, and IPs — into validated Ericsson SiteBasic and SiteEquipment auto-integration XML, plus the RBS summary file for manual integration.</p>
-        <div class="impact">Built to load without errors first time; already used on successful live site integrations.</div>
+        <div class="impact">&ldquo;Integration time was reduced significantly, and human errors are avoided&hellip; let&rsquo;s use it for all remaining sites.&rdquo; — Customer Project Manager</div>
         <div class="tags"><span class="tag">JavaScript</span><span class="tag">XML generation</span><span class="tag">Validation</span></div>
       </article>
 
@@ -978,11 +1000,83 @@
   </div>
 </section>
 
+<!-- ================= RECOGNITION ================= -->
+<section id="recognition">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">08 — Recognition</span>
+      <h2>What managers and colleagues say</h2>
+      <p>Feedback from line managers, customer project managers, and delivery engineers I've worked with across Ericsson.</p>
+    </div>
+
+    <figure class="rec-feature">
+      <blockquote>&ldquo;Your innovative approach and thoughtful insights have truly inspired us to enhance our delivery processes. Thanks to your contributions, we have been able to improve efficiency and quality, setting a new standard for excellence.&rdquo;</blockquote>
+      <figcaption><strong>Head of Field Operations, MEA</strong><span>Ericsson AllStars award · 2026</span></figcaption>
+    </figure>
+
+    <div class="awards">
+      <div class="award-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14l-2 7 5.5-3 5.5 3-2-7"/></svg></div>
+      <div>
+        <strong>3 &times; Ericsson AllStars awards in 2026</strong>
+        <span>From the Head of Field Operations MEA, my line manager, and RAN project leadership — for innovation, delivery, and continuous support.</span>
+      </div>
+    </div>
+
+    <div class="rec-grid">
+      <figure class="rec-card">
+        <span class="rec-kind">Line manager</span>
+        <blockquote>&ldquo;He has consistently demonstrated dedication, ownership, and a strong willingness to contribute to the team's success&hellip; Your dedication to seeking innovative ideas is truly inspiring.&rdquo;</blockquote>
+        <figcaption><strong>Line Manager</strong><span>Vendor Enablement, Middle East · Ericsson</span></figcaption>
+      </figure>
+      <figure class="rec-card">
+        <span class="rec-kind">Customer project</span>
+        <blockquote>&ldquo;The extra effort you always put to teach and mentor customer staff makes a big positive impact.&rdquo;</blockquote>
+        <figcaption><strong>Customer Project Manager</strong><span>Ericsson · Project Office</span></figcaption>
+      </figure>
+      <figure class="rec-card">
+        <span class="rec-kind">Investigation</span>
+        <blockquote>&ldquo;The diversity of the issues covered in your analysis, the attention to detail, the quality of the documentation and guidance provided to the customer and the quality of the investigation reports were all top drawer.&rdquo;</blockquote>
+        <figcaption><strong>Service Delivery Manager</strong><span>Ericsson · Customer Unit</span></figcaption>
+      </figure>
+      <figure class="rec-card">
+        <span class="rec-kind">Mentoring</span>
+        <blockquote>&ldquo;He has been an excellent technical mentor&hellip; His ability to simplify complex technical topics, share practical experience, and support the team through training and guidance has been outstanding.&rdquo;</blockquote>
+        <figcaption><strong>Implementation Manager</strong><span>Ericsson · Implementation Management</span></figcaption>
+      </figure>
+      <figure class="rec-card">
+        <span class="rec-kind">Delivery</span>
+        <blockquote>&ldquo;Your support, collaboration &amp; your communication and presentation skills&hellip; led to smooth delivery for more than 70 sites per week.&rdquo;</blockquote>
+        <figcaption><strong>Implementation Manager</strong><span>Ericsson · Implementation Management</span></figcaption>
+      </figure>
+      <figure class="rec-card">
+        <span class="rec-kind">Customer project</span>
+        <blockquote>&ldquo;I too would like to add my appreciation to the dedication and professionalism shown&hellip; I would recommend you for other similar assignments.&rdquo;</blockquote>
+        <figcaption><strong>Customer Project Manager</strong><span>Ericsson · Project Office</span></figcaption>
+      </figure>
+      <figure class="rec-card">
+        <span class="rec-kind">Project start-up</span>
+        <blockquote>&ldquo;Nour supported the project startup and training and helped to reduce the issues which usually happen at the project start&hellip; also managed customer relations when escalations happened in the field.&rdquo;</blockquote>
+        <figcaption><strong>RAN Integration Engineer</strong><span>Ericsson · Delivery Domain</span></figcaption>
+      </figure>
+      <figure class="rec-card">
+        <span class="rec-kind">Delivery</span>
+        <blockquote>&ldquo;Your professionalism, dedication, and remarkable agility in managing heavy workloads consistently stood out&hellip; a valuable team member with great collaboration skills.&rdquo;</blockquote>
+        <figcaption><strong>Service Delivery Management</strong><span>Ericsson · Delivery Domain</span></figcaption>
+      </figure>
+      <figure class="rec-card">
+        <span class="rec-kind">Technical support</span>
+        <blockquote>&ldquo;I appreciated your help with technical issues, your knowledge sharing, and your constructive communication.&rdquo;</blockquote>
+        <figcaption><strong>Technical Solution Engineer</strong><span>Ericsson · Global Service Delivery</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- ================= LEARNING & CERTIFICATIONS ================= -->
 <section id="learning">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">08 — Learning &amp; Certifications</span>
+      <span class="eyebrow">09 — Learning &amp; Certifications</span>
       <h2>Always learning — from the field to the cloud</h2>
       <p>A deliberate path from radio networks into cloud and software: structured programs, certifications, and building real products to make the knowledge stick.</p>
     </div>
@@ -1093,7 +1187,7 @@
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">09 — Contact</span>
+      <span class="eyebrow">10 — Contact</span>
       <h2>Let's talk</h2>
       <p>Open to Senior RAN, Technical Project Management, and Cloud/DevOps roles across the Gulf, Africa, and remote.</p>
     </div>
