@@ -145,7 +145,7 @@
   .netviz{width:100%;height:auto;}
   .netviz .node-dot{fill:var(--amber);}
   .netviz .hub-dot{fill:var(--teal);}
-  .netviz text{font-family:'IBM Plex Mono',monospace;font-size:11px;fill:var(--slate-300);}
+  .netviz text{font-family:'IBM Plex Mono',monospace;font-size:11px;fill:var(--slate-300);paint-order:stroke;stroke:var(--navy-950);stroke-width:5px;stroke-linejoin:round;}
   .netviz .hub-label{fill:var(--teal);font-weight:600;}
   .netviz .lane{stroke:var(--line-dark);stroke-width:1;fill:none;}
   .netviz .pulse{stroke:var(--amber);stroke-width:1.4;fill:none;stroke-dasharray:4 8;animation:dash 3.5s linear infinite;opacity:0.8;}
@@ -448,7 +448,7 @@
     <div>
       <svg class="netviz" viewBox="0 0 460 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Delivery footprint radiating from Cairo across the Middle East and Africa">
         <circle cx="230" cy="190" r="7" class="hub-dot"/>
-        <text x="230" y="176" text-anchor="middle" class="hub-label">CAIRO · HUB</text>
+        <text x="218" y="194" text-anchor="end" class="hub-label">CAIRO · HUB</text>
 
         <path class="lane" d="M230,190 C170,120 120,90 90,60"/>
         <path class="pulse" d="M230,190 C170,120 120,90 90,60"/>
@@ -468,15 +468,15 @@
 
         <path class="lane" d="M230,190 C220,150 210,120 205,90"/>
         <path class="pulse" d="M230,190 C220,150 210,120 205,90"/>
-        <circle cx="205" cy="90" r="4" class="node-dot"/><text x="150" y="86">PALESTINE</text>
+        <circle cx="205" cy="90" r="4" class="node-dot"/><text x="205" y="78" text-anchor="middle">PALESTINE</text>
 
         <path class="lane" d="M230,190 C240,230 250,270 260,300"/>
         <path class="pulse" d="M230,190 C240,230 250,270 260,300"/>
-        <circle cx="260" cy="300" r="4" class="node-dot"/><text x="270" y="304">TÜRKİYE</text>
+        <circle cx="260" cy="300" r="4" class="node-dot"/><text x="252" y="318" text-anchor="end">TÜRKİYE</text>
 
         <path class="lane" d="M230,190 C180,230 130,260 100,300"/>
         <path class="pulse" d="M230,190 C180,230 130,260 100,300"/>
-        <circle cx="100" cy="300" r="4" class="node-dot"/><text x="58" y="298">S. AFRICA</text>
+        <circle cx="100" cy="300" r="4" class="node-dot"/><text x="92" y="318" text-anchor="end">SOUTH AFRICA</text>
 
         <path class="lane" d="M230,190 C200,240 160,280 130,330"/>
         <path class="pulse" d="M230,190 C200,240 160,280 130,330"/>
