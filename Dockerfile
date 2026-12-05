@@ -6,7 +6,8 @@ LABEL org.opencontainers.image.title="nourgad-portfolio" \
       org.opencontainers.image.authors="Nour Gad"
 
 COPY deploy/docker/nginx.conf /etc/nginx/conf.d/default.conf
-COPY --chown=101:101 docs/index.html docs/devops.html docs/devops_portfolio.html /usr/share/nginx/html/
+COPY --chown=101:101 docs/index.html docs/devops.html docs/devops_portfolio.html docs/Nour_Gad_CV.pdf /usr/share/nginx/html/
+COPY --chown=101:101 docs/img /usr/share/nginx/html/img
 
 EXPOSE 8080
 
