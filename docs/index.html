@@ -270,7 +270,7 @@
   .ach-band{background:var(--navy-950);color:#fff;}
   .ach-band .section-head .eyebrow{color:var(--amber-soft);}
   .ach-band .section-head h2{color:#fff;}
-  .ach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-dark);border:1px solid var(--line-dark);}
+  .ach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-dark);border:1px solid var(--line-dark);}
   @media(max-width:900px){.ach-grid{grid-template-columns:repeat(2,1fr);}}
   @media(max-width:560px){.ach-grid{grid-template-columns:1fr;}}
   .ach-card{background:var(--navy-900);padding:22px 20px;}
@@ -453,20 +453,20 @@
         <circle cx="260" cy="300" r="4" class="node-dot"/><text x="270" y="304">TÜRKİYE</text>
 
         <path class="lane" d="M230,190 C180,230 130,260 100,300"/>
-        <path class="pulse r" d="M230,190 C180,230 130,260 100,300"/>
-        <circle cx="100" cy="300" r="4" class="node-dot r"/><text x="58" y="298">S. AFRICA</text>
+        <path class="pulse" d="M230,190 C180,230 130,260 100,300"/>
+        <circle cx="100" cy="300" r="4" class="node-dot"/><text x="58" y="298">S. AFRICA</text>
 
         <path class="lane" d="M230,190 C200,240 160,280 130,330"/>
-        <path class="pulse r" d="M230,190 C200,240 160,280 130,330"/>
-        <circle cx="130" cy="330" r="4" class="node-dot r"/><text x="90" y="348">ANGOLA</text>
+        <path class="pulse" d="M230,190 C200,240 160,280 130,330"/>
+        <circle cx="130" cy="330" r="4" class="node-dot"/><text x="90" y="348">ANGOLA</text>
 
         <path class="lane" d="M230,190 C290,220 340,250 370,290"/>
-        <path class="pulse r" d="M230,190 C290,220 340,250 370,290"/>
-        <circle cx="370" cy="290" r="4" class="node-dot r"/><text x="330" y="308">OMAN</text>
+        <path class="pulse" d="M230,190 C290,220 340,250 370,290"/>
+        <circle cx="370" cy="290" r="4" class="node-dot"/><text x="330" y="308">OMAN</text>
 
         <path class="lane" d="M230,190 C310,210 380,230 420,250"/>
-        <path class="pulse r" d="M230,190 C310,210 380,230 420,250"/>
-        <circle cx="420" cy="250" r="4" class="node-dot r"/><text x="380" y="268">ZAMBIA</text>
+        <path class="pulse" d="M230,190 C310,210 380,230 420,250"/>
+        <circle cx="420" cy="250" r="4" class="node-dot"/><text x="380" y="268">ZAMBIA</text>
       </svg>
     </div>
   </div>
@@ -485,14 +485,14 @@
     <div class="stat-row">
       <div class="stat"><div class="num">10+</div><div class="label">Years in Telecom</div></div>
       <div class="stat"><div class="num">10</div><div class="label">Countries Delivered</div></div>
-      <div class="stat"><div class="num">80+</div><div class="label">Engineers Trained</div></div>
+      <div class="stat"><div class="num">100+</div><div class="label">Engineers Trained</div></div>
       <div class="stat"><div class="num">2G→5G</div><div class="label">Every RAN Generation</div></div>
     </div>
 
     <div class="about-grid">
       <div class="about-text">
         <p>I'm a <strong>PMP®-certified Senior RAN Engineer and Technical Project Manager</strong> at <strong>Ericsson MMEA</strong>, where I mentor and certify the partner (ASP) teams that install, integrate, and commission radio sites across the Middle East &amp; Africa.</p>
-        <p>My work sits between the field and the program: leading multi-team rollouts, resolving integration and commissioning issues across <strong>Ericsson, Huawei, and Nokia</strong> environments, and turning that knowledge into training that field engineers can act on — delivered bilingually in Arabic and English, on-site and remote. I've worked across every generation from 2G to 5G, including research and testing work on 6G.</p>
+        <p>My work sits between the field and the program: leading multi-team rollouts, resolving integration and commissioning issues across <strong>Ericsson, Huawei, and Nokia</strong> environments, and turning that knowledge into training that field engineers can act on — 100+ engineers trained across the region, on-site and remote, in Arabic and English. I've worked across every generation from 2G to 5G, including research and testing work on 6G.</p>
         <p>Alongside delivery, I build the <strong>tools my teams actually use</strong> — MOP generators, productivity dashboards, and QA workflows — and I'm certified in <strong>Google Cloud (ACE)</strong> and <strong>Kubernetes (KCNA)</strong>, bringing DevOps practice into telecom operations. Outside work, I design and ship my own <strong>mobile apps</strong> for Google Play.</p>
         <div class="edu">
           <span class="eyebrow">Education</span>
@@ -509,14 +509,13 @@
           <span class="country-chip">JORDAN</span>
           <span class="country-chip">PALESTINE</span>
           <span class="country-chip">TÜRKİYE</span>
-          <span class="country-chip remote">SOUTH AFRICA</span>
-          <span class="country-chip remote">ANGOLA</span>
-          <span class="country-chip remote">OMAN</span>
-          <span class="country-chip remote">ZAMBIA</span>
+          <span class="country-chip">SOUTH AFRICA</span>
+          <span class="country-chip">ANGOLA</span>
+          <span class="country-chip">OMAN</span>
+          <span class="country-chip">ZAMBIA</span>
         </div>
         <div class="legend">
-          <span><span class="dot onsite"></span>On-site delivery</span>
-          <span><span class="dot remote"></span>Remote support &amp; training</span>
+          <span><span class="dot onsite"></span>On-site and remote — daily support across all markets</span>
         </div>
         <div class="operators">
           <span class="eyebrow">Operators served</span>
@@ -543,13 +542,11 @@
         </div>
         <div class="org">Ericsson <span>· MMEA (Middle East &amp; Africa) · Cairo-based, regional</span></div>
         <ul>
-          <li><strong>Mentor and certify ASP field teams</strong> on RAN installation, integration, and commissioning quality across MMEA markets — on-site and remote support spanning the Gulf, Levant, and Southern Africa.</li>
-          <li><strong>Designed and delivered a 2-month RAN technical training program</strong> — 5 batches, 80 field engineers from Jawwal, Duracom, and subcontractor teams in Palestine — covering hardware, commissioning, MoShell/LMT/ZT, and troubleshooting.</li>
-          <li>Served five years as <strong>Project Coordinator on Ericsson's Saudi Arabia project</strong>, coordinating field teams, partners, and delivery reporting.</li>
-          <li><strong>Built internal automation tools</strong> — a RAN/TRM MOP Generator, an RBS site script generator, an ASP productivity dashboard, and field reference matrices — cutting manual documentation work for regional teams.</li>
-          <li>Delivered remote <strong>RAN installation &amp; commissioning training</strong> for a 25-site rollout in Lebanon, and prepared a 5-day 4G installation curriculum for new field teams in Palestine.</li>
-          <li>Authored the training material behind these programs — RAN fundamentals, baseband alarms with real MoShell logs, Zero Touch / LMT integration, NETCONF lab integration, and power-system installation decks.</li>
-          <li>Provide remote training and live support for Jawwal's <strong>SRS (Smart Rollout Support)</strong> tool, coordinating between field, NDO, and Ericsson stakeholders.</li>
+          <li><strong>Mentor and certify ASP field teams</strong> on RAN installation, integration, and commissioning quality — daily on-site and remote support for rollout teams across the Gulf, the Levant, and Africa, including Saudi Arabia, UAE, Jordan, Palestine, South Africa, Angola, and Zambia.</li>
+          <li><strong>Design and deliver RAN technical training</strong> — more than 100 field engineers trained across multiple countries and operators, covering hardware installation, commissioning, MoShell / LMT / Zero Touch integration, and troubleshooting, with the training material written in-house.</li>
+          <li><strong>Lead multi-team 4G/5G rollouts</strong> — new sites, swaps, and expansions — from installation through integration, commissioning, and acceptance, with full safety and quality compliance; including five years coordinating delivery on Ericsson's Saudi Arabia program.</li>
+          <li><strong>Provide live remote troubleshooting</strong> and train operator and partner teams on rollout-support tools, working between field teams, customers, and Ericsson stakeholders.</li>
+          <li><strong>Build internal automation tools</strong> — MOP generator, RBS site script generator, ASP productivity dashboard, and field reference matrices — cutting manual work for regional teams.</li>
         </ul>
         <div class="tags">
           <span class="tag">LTE / 5G RAN</span><span class="tag">ASP Management</span><span class="tag">Training Design</span>
@@ -860,69 +857,70 @@
   </div>
 </section>
 
-<!-- ================= PROJECTS ================= -->
+<!-- ================= DELIVERY ================= -->
 <section id="projects">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">06 — Selected Delivery</span>
-      <h2>Projects across markets and operators</h2>
+      <span class="eyebrow">06 — What I Deliver</span>
+      <h2>Day-to-day delivery across the Middle East &amp; Africa</h2>
+      <p>The same core work, repeated across many markets and operators — not one-off projects.</p>
     </div>
     <div class="proj-grid">
 
       <div class="proj-card feature">
-        <span class="eyebrow">Palestine — Jawwal &amp; Duracom</span>
-        <h3>RAN Technical Training Program</h3>
-        <p>Designed and delivered a 2-month RAN technical training program across 5 batches, training 80 field engineers from Jawwal, Duracom, and subcontractor teams — covering hardware installation, commissioning, MoShell/LMT/ZT, and troubleshooting.</p>
-        <div class="tags"><span class="tag">RAN Training</span><span class="tag">Multi-batch Delivery</span><span class="tag">Assessment</span></div>
+        <span class="eyebrow">Gulf · Levant · Africa</span>
+        <h3>4G / 5G Rollout &amp; Deployment</h3>
+        <p>New-site builds, swaps, and expansions run with multiple field teams at once — from installation through integration, commissioning, and handover, to safety and quality standards.</p>
+        <div class="tags"><span class="tag">5G RAN</span><span class="tag">Multi-team Leadership</span><span class="tag">Commissioning</span></div>
       </div>
 
       <div class="proj-card feature">
-        <span class="eyebrow">Palestine — Jawwal</span>
-        <h3>PLS Rollout &amp; SRS Support</h3>
-        <p>Supporting the Jawwal PLS rollout with tracker analysis and dashboards, plus remote training and live support for the SRS tool — resolving site-upload validation errors and drafting communications between field, NDO, and Ericsson.</p>
-        <div class="tags"><span class="tag">Rollout Tracking</span><span class="tag">Dashboards</span><span class="tag">Remote Training</span></div>
+        <span class="eyebrow">100+ engineers · multiple countries</span>
+        <h3>Technical Training &amp; Certification</h3>
+        <p>Structured RAN programs for operator, partner, and subcontractor engineers — hardware, commissioning, integration, alarms, and troubleshooting — followed by assessment and certification of field teams.</p>
+        <div class="tags"><span class="tag">Curriculum Design</span><span class="tag">On-site &amp; Remote</span><span class="tag">Assessment</span></div>
       </div>
 
       <div class="proj-card">
-        <span class="eyebrow">KSA — STC</span>
-        <h3>5G New Sites Deployment</h3>
-        <p>Led 14 teams to install and commission 5G-ready equipment, delivering next-generation infrastructure with full safety and quality compliance.</p>
-        <div class="tags"><span class="tag">5G RAN</span><span class="tag">Team Leadership</span><span class="tag">Commissioning</span></div>
+        <span class="eyebrow">Daily · all markets</span>
+        <h3>Remote Support &amp; Troubleshooting</h3>
+        <p>Live support for field teams in every market, from the Gulf to South Africa — resolving integration and commissioning issues, tool and upload errors, and keeping rollouts moving.</p>
+        <div class="tags"><span class="tag">Troubleshooting</span><span class="tag">Rollout Tools</span><span class="tag">Stakeholder Comms</span></div>
       </div>
 
       <div class="proj-card">
-        <span class="eyebrow">Djibouti</span>
-        <h3>RAN Site Investigation</h3>
-        <p>Country-wide investigation of RAN infrastructure issues, documenting platform-specific findings and recommended corrective actions.</p>
+        <span class="eyebrow">Quality</span>
+        <h3>Quality, QA &amp; Acceptance</h3>
+        <p>Installation photo QA, snag lists, and acceptance (PAT) documentation — closing issues fast to cut rework and customer complaints.</p>
+        <div class="tags"><span class="tag">PAT</span><span class="tag">Photo QA</span><span class="tag">Snag Management</span></div>
+      </div>
+
+      <div class="proj-card">
+        <span class="eyebrow">Partners</span>
+        <h3>ASP &amp; Partner Management</h3>
+        <p>Coordinating partner companies and their implementation teams — capacity planning, productivity tracking, HSE certification, and drone-assisted site surveys.</p>
+        <div class="tags"><span class="tag">ASP Management</span><span class="tag">Productivity KPIs</span><span class="tag">HSE</span></div>
+      </div>
+
+      <div class="proj-card">
+        <span class="eyebrow">Transmission</span>
+        <h3>Microwave &amp; E-band Links</h3>
+        <p>Microwave transmission installation and trials, including a first successful E-band plus traditional-link trial that helped win a major contract.</p>
+        <div class="tags"><span class="tag">Microwave</span><span class="tag">E-band</span><span class="tag">Trials</span></div>
+      </div>
+
+      <div class="proj-card">
+        <span class="eyebrow">Investigation</span>
+        <h3>Site Audits &amp; Root-Cause Analysis</h3>
+        <p>Country-wide investigations of RAN infrastructure issues, with platform-specific findings and corrective-action plans.</p>
         <div class="tags"><span class="tag">Site Audit</span><span class="tag">Root Cause</span><span class="tag">Reporting</span></div>
       </div>
 
       <div class="proj-card">
-        <span class="eyebrow">Jordan — Umniah</span>
-        <h3>PAT Technical Documentation</h3>
-        <p>Owned PAT document submission and clearance for end-to-end project delivery, significantly reducing customer complaints by resolving acceptance issues quickly.</p>
-        <div class="tags"><span class="tag">PAT Process</span><span class="tag">Documentation</span><span class="tag">Quality Assurance</span></div>
-      </div>
-
-      <div class="proj-card">
-        <span class="eyebrow">UAE — du</span>
-        <h3>Field Project Management</h3>
-        <p>Managed field teams to project objectives, produced analytical progress reports, and administered team HSE certification.</p>
-        <div class="tags"><span class="tag">Project Management</span><span class="tag">Analytics</span><span class="tag">HSE Compliance</span></div>
-      </div>
-
-      <div class="proj-card">
-        <span class="eyebrow">Angola — Unitel</span>
-        <h3>ASP Operations &amp; Drone Survey</h3>
-        <p>Supported 3 ASPs running 10+ implementation teams, including drone operations for site inspection and data collection.</p>
-        <div class="tags"><span class="tag">ASP Management</span><span class="tag">Drone Operations</span></div>
-      </div>
-
-      <div class="proj-card">
-        <span class="eyebrow">Cloud Infrastructure</span>
-        <h3>OpenStack Environment for Packet Core</h3>
-        <p>Prepared the VM hosting environment for packet core systems in a telecom project, applying cloud-native infrastructure and automation practices.</p>
-        <div class="tags"><span class="tag">OpenStack</span><span class="tag">VM Management</span><span class="tag">Packet Core</span></div>
+        <span class="eyebrow">Cloud</span>
+        <h3>Cloud Infrastructure for Telecom</h3>
+        <p>Prepared OpenStack VM environments for packet core systems, applying cloud-native and automation practices.</p>
+        <div class="tags"><span class="tag">OpenStack</span><span class="tag">Packet Core</span><span class="tag">Automation</span></div>
       </div>
 
     </div>
@@ -939,13 +937,13 @@
     <div class="ach-grid">
       <div class="ach-card">
         <span class="ic">TRAINING</span>
-        <h4>80 Engineers Trained</h4>
-        <p>Five batches in a 2-month RAN technical program for Jawwal, Duracom, and subcontractor teams.</p>
+        <h4>100+ Engineers Trained</h4>
+        <p>Field engineers trained and certified across multiple countries, on-site and remote.</p>
       </div>
       <div class="ach-card">
         <span class="ic">TRANSMISSION</span>
-        <h4>First E-band Trial for Orange</h4>
-        <p>Led the first successful E-band + traditional link transmission trial, helping land a major contract.</p>
+        <h4>First E-band Trial Won a Contract</h4>
+        <p>Led the first successful E-band + traditional-link transmission trial, helping land a major contract.</p>
       </div>
       <div class="ach-card">
         <span class="ic">DELIVERY</span>
@@ -954,28 +952,18 @@
       </div>
       <div class="ach-card">
         <span class="ic">GROWTH</span>
-        <h4>FSO Scope Extended</h4>
-        <p>Ericsson FSO operations extended into new RAN and transmission areas on the strength of delivery performance.</p>
+        <h4>Scope Extended</h4>
+        <p>Field service operations extended into new RAN and transmission areas on the strength of delivery.</p>
       </div>
       <div class="ach-card">
         <span class="ic">QUALITY</span>
         <h4>Fewer Customer Complaints</h4>
-        <p>Significantly reduced complaints by resolving PAT issues and tightening acceptance quality.</p>
+        <p>Cut complaints by resolving acceptance (PAT) issues quickly and tightening installation quality.</p>
       </div>
       <div class="ach-card">
         <span class="ic">READINESS</span>
         <h4>Faster Team Readiness</h4>
-        <p>Raised FTR/FTP installation readiness by introducing new Ericsson tools to field teams.</p>
-      </div>
-      <div class="ach-card">
-        <span class="ic">CLOUD</span>
-        <h4>GCP PCA Cohort — #8 Silver</h4>
-        <p>Ranked 8th in the Silver League of the Google Cloud PCA cohort sponsored by Ericsson.</p>
-      </div>
-      <div class="ach-card">
-        <span class="ic">CERTIFIED</span>
-        <h4>ACE + KCNA in 2026</h4>
-        <p>Earned Google Cloud Associate Cloud Engineer and Kubernetes &amp; Cloud Native Associate certifications.</p>
+        <p>Raised first-time-right installation readiness by introducing new tools to field teams.</p>
       </div>
     </div>
   </div>
