@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MOP Generator — Case Study · Nour Gad</title>
-<meta name="description" content="How Nour Gad built a web app that generates site installation Methods of Procedure for RAN and microwave work in any country.">
+<meta name="description" content="How Nour Gad built a browser app that builds time-phased installation MOPs for RAN and microwave work in any country, exported to Excel and PDF.">
 <meta name="author" content="Nour Gad">
 <meta name="theme-color" content="#0A1128">
 <link rel="canonical" href="https://nourgad.github.io/case-mop.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="MOP Generator — Case Study · Nour Gad">
-<meta property="og:description" content="How Nour Gad built a web app that generates site installation Methods of Procedure for RAN and microwave work in any country.">
+<meta property="og:description" content="How Nour Gad built a browser app that builds time-phased installation MOPs for RAN and microwave work in any country, exported to Excel and PDF.">
 <meta property="og:url" content="https://nourgad.github.io/portfolio/case-mop.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A1128'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23F2A64B'%3ENG%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -450,6 +450,19 @@
   .case ul{padding-left:20px;display:grid;gap:6px;}
   .case .quote{border-left:3px solid var(--amber);background:#FFF7EC;padding:16px 20px;border-radius:0 6px 6px 0;margin:12px 0;color:var(--ink);font-family:'Space Grotesk',sans-serif;font-size:1.05rem;}
   .case .quote span{display:block;font-family:'Inter',sans-serif;font-size:0.82rem;color:var(--ink-soft);margin-top:6px;}
+  .diagram{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px;margin:14px 0;overflow-x:auto;}
+  .diagram svg{display:block;width:100%;min-width:680px;height:auto;}
+  .diagram figcaption{font-size:0.78rem;color:var(--ink-soft);margin-top:8px;font-family:'IBM Plex Mono',monospace;}
+  .dg .bx{fill:#fff;stroke:#C7CCDA;stroke-width:1.2;} .dg .ba{fill:#FFF7EC;stroke:#F2A64B;stroke-width:1.4;} .dg .bd{fill:#0F1A38;}
+  .dg .t{font:600 13px 'Space Grotesk',sans-serif;fill:#0F1A38;} .dg .tw{font:600 13px 'Space Grotesk',sans-serif;fill:#fff;}
+  .dg .s{font:11px 'Inter',sans-serif;fill:#4A5164;} .dg .sw{font:11px 'Inter',sans-serif;fill:#C7CCDA;}
+  .dg .grp{fill:#F6FBFA;stroke:#3FA9A0;stroke-width:1.2;stroke-dasharray:5 4;} .dg .gl{font:600 10px 'IBM Plex Mono',monospace;fill:#1E7460;letter-spacing:0.08em;}
+  .dg .ar{stroke:#B9701F;stroke-width:1.6;fill:none;} .dg .al,.dg .nt{font:11px 'Inter',sans-serif;fill:#4A5164;}
+  .shot{margin:14px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;}
+  .shot img{display:block;width:100%;height:auto;}
+  .shot figcaption{font-size:0.8rem;color:var(--ink-soft);padding:10px 14px;border-top:1px solid var(--line);}
+  .shot-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:760px){.shot-grid{grid-template-columns:1fr;}}
   .facts-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:20px 0;}
   @media(max-width:640px){.facts-row{grid-template-columns:1fr;}}
   .facts-row div{background:#fff;padding:14px 16px;font-size:0.86rem;color:var(--ink-soft);}
@@ -475,37 +488,42 @@
     <div>
       <span class="eyebrow">CASE STUDY · WEB APPLICATION</span>
       <h1>MOP Generator</h1>
-      <p class="lede" style="max-width:720px;">A web app that turns site and equipment data into a complete installation Method of Procedure — for RAN or microwave (TRM) work, in any country.</p>
+      <p class="lede" style="max-width:720px;">A browser app that builds a time-phased installation Method of Procedure from site types and equipment — for RAN or microwave (TRM) work, in any country.</p>
     </div>
   </div>
 </header>
 <main id="main">
 <section>
   <div class="wrap case">
-    <div class="facts-row"><div><b>My role</b>Idea, design, build, and application owner</div><div><b>Status</b>Live on GitHub Pages · internal hosting requested</div><div><b>Stack</b>JavaScript · Excel / PDF · GitHub Actions</div></div>
+    <div class="facts-row"><div><b>My role</b>Idea, design, build, and application owner</div><div><b>Status</b>Live on GitHub Pages · internal hosting requested</div><div><b>Stack</b>JavaScript · ExcelJS · jsPDF · PWA</div></div>
 
     <h2>The problem</h2>
-    <p>Every installation needs a Method of Procedure (MOP) that tells field teams exactly what to install and how. These were drafted by hand for each site, usually by copying an older document from another country — slow, and easy to get wrong when the equipment or market changes.</p>
+    <p>Every installation needs a Method of Procedure (MOP): which steps, which crew, how long, and when the outage happens. These were drafted by hand for each project, usually by copying an older document from another country — slow, and easy to get wrong when equipment, site types, or outage rules change.</p>
 
-    <h2>The workflow</h2>
-    <div class="flow"><div class="step"><b>1 · Choose mode</b>RAN site or TRM microwave link</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>2 · Site data</b>country, site, equipment</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>3 · Generate</b>MOP built from template</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>4 · Export</b>Excel or PDF</div></div>
-
-    <h2>The solution</h2>
-    <ul>
-      <li>Two modes chosen at the start: <strong>RAN</strong> site installation and <strong>TRM</strong> microwave-link installation.</li>
-      <li>The country is a variable, so one tool serves any market instead of one document per country.</li>
-      <li>Templates built from real field MOPs — a RAN swap/modernisation MOP from Lebanon, and TRM MOPs from Libya and Madagascar.</li>
-      <li>Exports a ready-to-use MOP as Excel or PDF.</li>
-    </ul>
+    <h2>How it works</h2>
+    <p>Pick <strong>RAN</strong> (site installation) or <strong>TRM</strong> (microwave links), enter the country, site or link types, equipment, unit install times, and the approved outage window. The app plans each type day by day, flags anything that runs past the outage window, and lets you move, add, or remove steps on a timeline.</p>
+    <div class="shot-grid">
+      <figure class="shot"><img src="img/mop-ran.webp" alt="RAN mode: four site types with day plans and a two-day timeline" loading="lazy" width="1400" height="900"><figcaption>RAN mode — site types, day plans, and the step timeline.</figcaption></figure>
+      <figure class="shot"><img src="img/mop-trm.webp" alt="TRM mode: microwave link types with swap methods and outage windows" loading="lazy" width="1400" height="900"><figcaption>TRM mode — link types, swap methods, and outage checks.</figcaption></figure>
+    </div>
+    <p style="font-size:0.85rem">Screenshots show the app's built-in example setups, not a customer project.</p>
 
     <h2>Architecture</h2>
-    <div class="flow"><div class="step"><b>GitHub repository</b>source code</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>GitHub Actions</b>build and deploy</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>GitHub Pages</b>live web app</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Next</b>internal Ericsson hosting — test, then production</div></div>
+    <figure class="diagram"><svg class="dg" viewBox="0 0 780 300" role="img" aria-label="MOP Generator — architecture"><defs><marker id="ah-mop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B9701F"/></marker></defs><rect class="bx" x="10" y="40" width="150" height="70" rx="6"/><text class="t" x="85.0" y="61.0" text-anchor="middle">Setup inputs</text><text class="s" x="85.0" y="77.0" text-anchor="middle">country, site / link types</text><text class="s" x="85.0" y="91.0" text-anchor="middle">unit times, outage rules</text><rect class="bx" x="10" y="134" width="150" height="58" rx="6"/><text class="t" x="85.0" y="156.0" text-anchor="middle">Saved setup</text><text class="s" x="85.0" y="172.0" text-anchor="middle">.json shared in the team</text><rect class="grp" x="186" y="18" width="384" height="190" rx="8"/><text class="gl" x="198" y="34">BROWSER APP · INSTALLABLE · WORKS OFFLINE</text><rect class="ba" x="204" y="58" width="166" height="80" rx="6"/><text class="t" x="287.0" y="77.0" text-anchor="middle">Scheduling engine</text><text class="s" x="287.0" y="93.0" text-anchor="middle">RAN or TRM mode</text><text class="s" x="287.0" y="107.0" text-anchor="middle">2–4 day plan per type</text><text class="s" x="287.0" y="121.0" text-anchor="middle">outage window check</text><rect class="bx" x="390" y="58" width="162" height="80" rx="6"/><text class="t" x="471.0" y="84.0" text-anchor="middle">Timeline &amp; step editor</text><text class="s" x="471.0" y="100.0" text-anchor="middle">move, add, remove steps</text><text class="s" x="471.0" y="114.0" text-anchor="middle">auto-balance days</text><rect class="bx" x="204" y="148" width="348" height="50" rx="6"/><text class="t" x="378.0" y="166.0" text-anchor="middle">No backend</text><text class="s" x="378.0" y="182.0" text-anchor="middle">all processing stays in the browser · no data leaves the PC</text><rect class="bd" x="606" y="40" width="164" height="70" rx="6"/><text class="tw" x="688.0" y="61.0" text-anchor="middle">Excel MOP</text><text class="sw" x="688.0" y="77.0" text-anchor="middle">dashboard, sheet per type</text><text class="sw" x="688.0" y="91.0" text-anchor="middle">connections, site tracker</text><rect class="bd" x="606" y="128" width="164" height="52" rx="6"/><text class="tw" x="688.0" y="147.0" text-anchor="middle">PDF MOP</text><text class="sw" x="688.0" y="163.0" text-anchor="middle">printable copy</text><path class="ar" d="M160,75 L204,90" marker-end="url(#ah-mop)"/><path class="ar" d="M160,163 L204,120" marker-end="url(#ah-mop)"/><path class="ar" d="M370,98 L390,98" marker-end="url(#ah-mop)"/><path class="ar" d="M552,88 L606,75" marker-end="url(#ah-mop)"/><path class="ar" d="M552,110 L606,150" marker-end="url(#ah-mop)"/><rect class="bx" x="10" y="236" width="170" height="46" rx="6"/><text class="t" x="95.0" y="263.0" text-anchor="middle">GitHub repository</text><rect class="bx" x="214" y="236" width="170" height="46" rx="6"/><text class="t" x="299.0" y="263.0" text-anchor="middle">GitHub Actions</text><rect class="ba" x="418" y="236" width="170" height="46" rx="6"/><text class="t" x="503.0" y="263.0" text-anchor="middle">GitHub Pages (live)</text><rect class="bx" x="622" y="236" width="148" height="46" rx="6"/><text class="t" x="696.0" y="263.0" text-anchor="middle">Docker / NGINX option</text><path class="ar" d="M180,259 L214,259" marker-end="url(#ah-mop)"/><path class="ar" d="M384,259 L418,259" marker-end="url(#ah-mop)"/><text class="nt" x="10" y="226" text-anchor="start">DEPLOYMENT</text></svg><figcaption>MOP Generator — architecture</figcaption></figure>
+
+    <h2>What the export contains</h2>
+    <ul>
+      <li><strong>Dashboard</strong> — days, hours per day, outage window, site-days, and project finish date.</li>
+      <li><strong>One sheet per site type</strong> — steps, team, impact, dependencies, start and end times.</li>
+      <li><strong>Connections</strong> — what connects to what, with quantities per site type.</li>
+      <li><strong>Site tracker</strong> — an automatic schedule per team, aware of the country's weekend.</li>
+    </ul>
 
     <h2>My contribution</h2>
-    <p>I built the tool end to end and presented it to my line manager. When he asked whether it could cover microwave transmission, I added the TRM mode. I'm the application owner on the request to host it internally on Ericsson's web service platform.</p>
+    <p>I built the tool end to end and presented it to my line manager. When he asked whether it could cover microwave transmission, I added the TRM mode, with templates built from real field MOPs. Setups can be saved as a file and shared with the team, and the app installs and works offline. I'm the application owner on the request to host it on Ericsson's internal web platform.</p>
 
     <h2>Impact</h2>
-    <p>Field teams can produce a MOP from site data instead of drafting one by hand, with the same structure in every country. Internal hosting has been requested so regional teams can use it inside Ericsson.</p>
+    <p>Teams can produce a complete, consistent MOP from site data instead of drafting one by hand, with the same structure in every country. <strong>Before vs. after:</strong> no timed comparison has been recorded yet, so no time saving is claimed here.</p>
     <p style="margin-top:16px"><a class="btn btn-ghost" style="color:var(--navy-900);border-color:var(--line)" href="https://github.com/nourGAD/MOP-generator" target="_blank" rel="noopener">View the repository →</a></p>
 
     <p style="margin-top:36px"><a class="btn btn-primary" href="devops.html">← Back to case studies</a></p>

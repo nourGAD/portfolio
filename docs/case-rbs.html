@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RBS Site Script Generator — Case Study · Nour Gad</title>
-<meta name="description" content="How Nour Gad built a guided tool that generates validated Ericsson RBS auto-integration scripts, reducing integration time and human error.">
+<meta name="description" content="How Nour Gad built a browser tool that generates validated Ericsson RBS auto-integration scripts from the TRM IP plan, reducing integration time and human error.">
 <meta name="author" content="Nour Gad">
 <meta name="theme-color" content="#0A1128">
 <link rel="canonical" href="https://nourgad.github.io/case-rbs.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="RBS Site Script Generator — Case Study · Nour Gad">
-<meta property="og:description" content="How Nour Gad built a guided tool that generates validated Ericsson RBS auto-integration scripts, reducing integration time and human error.">
+<meta property="og:description" content="How Nour Gad built a browser tool that generates validated Ericsson RBS auto-integration scripts from the TRM IP plan, reducing integration time and human error.">
 <meta property="og:url" content="https://nourgad.github.io/portfolio/case-rbs.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A1128'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23F2A64B'%3ENG%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -450,6 +450,19 @@
   .case ul{padding-left:20px;display:grid;gap:6px;}
   .case .quote{border-left:3px solid var(--amber);background:#FFF7EC;padding:16px 20px;border-radius:0 6px 6px 0;margin:12px 0;color:var(--ink);font-family:'Space Grotesk',sans-serif;font-size:1.05rem;}
   .case .quote span{display:block;font-family:'Inter',sans-serif;font-size:0.82rem;color:var(--ink-soft);margin-top:6px;}
+  .diagram{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px;margin:14px 0;overflow-x:auto;}
+  .diagram svg{display:block;width:100%;min-width:680px;height:auto;}
+  .diagram figcaption{font-size:0.78rem;color:var(--ink-soft);margin-top:8px;font-family:'IBM Plex Mono',monospace;}
+  .dg .bx{fill:#fff;stroke:#C7CCDA;stroke-width:1.2;} .dg .ba{fill:#FFF7EC;stroke:#F2A64B;stroke-width:1.4;} .dg .bd{fill:#0F1A38;}
+  .dg .t{font:600 13px 'Space Grotesk',sans-serif;fill:#0F1A38;} .dg .tw{font:600 13px 'Space Grotesk',sans-serif;fill:#fff;}
+  .dg .s{font:11px 'Inter',sans-serif;fill:#4A5164;} .dg .sw{font:11px 'Inter',sans-serif;fill:#C7CCDA;}
+  .dg .grp{fill:#F6FBFA;stroke:#3FA9A0;stroke-width:1.2;stroke-dasharray:5 4;} .dg .gl{font:600 10px 'IBM Plex Mono',monospace;fill:#1E7460;letter-spacing:0.08em;}
+  .dg .ar{stroke:#B9701F;stroke-width:1.6;fill:none;} .dg .al,.dg .nt{font:11px 'Inter',sans-serif;fill:#4A5164;}
+  .shot{margin:14px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;}
+  .shot img{display:block;width:100%;height:auto;}
+  .shot figcaption{font-size:0.8rem;color:var(--ink-soft);padding:10px 14px;border-top:1px solid var(--line);}
+  .shot-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:760px){.shot-grid{grid-template-columns:1fr;}}
   .facts-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:20px 0;}
   @media(max-width:640px){.facts-row{grid-template-columns:1fr;}}
   .facts-row div{background:#fff;padding:14px 16px;font-size:0.86rem;color:var(--ink-soft);}
@@ -475,40 +488,44 @@
     <div>
       <span class="eyebrow">CASE STUDY · TELECOM AUTOMATION</span>
       <h1>RBS Site Script Generator</h1>
-      <p class="lede" style="max-width:720px;">A guided tool that turns site data into validated Ericsson auto-integration scripts — built so they load first time, without manual errors.</p>
+      <p class="lede" style="max-width:720px;">A browser tool that turns the TRM IP plan into validated Ericsson auto-integration files — checked before download, so the node doesn't reject them on site.</p>
     </div>
   </div>
 </header>
 <main id="main">
 <section>
   <div class="wrap case">
-    <div class="facts-row"><div><b>My role</b>Idea, design, and build — end to end</div><div><b>Status</b>Used on live site integrations</div><div><b>Stack</b>JavaScript · XML generation · validation</div></div>
+    <div class="facts-row"><div><b>My role</b>Idea, design, and build — end to end</div><div><b>Status</b>Used on live site integrations</div><div><b>Stack</b>JavaScript · XML · runs fully in the browser</div></div>
 
     <h2>The problem</h2>
-    <p>Every Ericsson radio site needs its integration scripts — SiteBasic and SiteEquipment XML — prepared from the site's IP plan, VLANs, and node details. Written by hand, a single typo or mismatched value means the script fails to load, the integration stops, and the team loses time on site.</p>
+    <p>Every Ericsson radio site needs two NETCONF files for AutoIntegration — Site Basic and Site Equipment — built from the site's IP plan: VLANs, IPs, gateways, NTP/SNMP, and radios. Written by hand, one duplicate VLAN, a gateway outside the subnet, or a space in a name makes the node reject the file, and the integration stops on site.</p>
 
-    <h2>The workflow</h2>
-    <div class="flow"><div class="step"><b>1 · Start</b>new site or import</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>2 · Site &amp; node</b>site and node details</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>3 · Interfaces</b>VLANs and IPs</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>4 · Review</b>check every value</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>5 · Validate &amp; generate</b>script files out</div></div>
-
-    <h2>The solution</h2>
-    <ul>
-      <li>A step-by-step, dashboard-style workflow that asks only for the data each step needs.</li>
-      <li>Validation before generation, so inconsistent addressing is caught before the script reaches the node.</li>
-      <li>Generates the <strong>SiteBasic</strong> and <strong>SiteEquipment</strong> auto-integration XML, plus an <strong>RBS summary file</strong> for manual integration.</li>
-      <li>Safe by design: the upgrade package is never guessed — it must be provided — and file names use only letters, digits, and underscores so they load cleanly.</li>
-    </ul>
+    <h2>How it works</h2>
+    <p><strong>Quick mode</strong> handles many sites at once: paste the TRM rows straight from Excel, set the radios per site, and download one folder per site. Every site shows <em>Ready</em> or its problems in plain words, and sites with problems are left out of the download until fixed.</p>
+    <figure class="shot"><img src="img/rbs-quick.webp" alt="Quick mode table with three demo sites: two ready, one with two problems highlighted in red" loading="lazy" width="1400" height="1005"><figcaption>Quick mode with made-up demo data. DEMO003 has a gateway outside its subnet and a VLAN clash, so it is held back from the download.</figcaption></figure>
+    <p><strong>Advanced mode</strong> is a five-step builder — start, site &amp; node, interfaces, review, validate &amp; generate — and can import existing ENM files or reuse a known-good site as a <strong>project template</strong>, changing only the site values.</p>
+    <figure class="shot"><img src="img/rbs-advanced.webp" alt="Advanced mode start screen with a five-step workflow rail" loading="lazy" width="1400" height="900"><figcaption>Advanced mode: import ENM files, start from scratch, load an example, or use a project template.</figcaption></figure>
 
     <h2>Architecture</h2>
-    <div class="flow"><div class="step"><b>Input form</b>guided steps</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Validation layer</b>addressing and naming rules</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Template engine</b>Ericsson XML structure</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Outputs</b>SiteBasic · SiteEquipment · RBS summary</div></div>
+    <figure class="diagram"><svg class="dg" viewBox="0 0 780 270" role="img" aria-label="RBS Site Script Generator — architecture"><defs><marker id="ah-rbs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B9701F"/></marker></defs><rect class="bx" x="10" y="50" width="140" height="62" rx="6"/><text class="t" x="80.0" y="74.0" text-anchor="middle">TRM sheet rows</text><text class="s" x="80.0" y="90.0" text-anchor="middle">pasted from Excel</text><rect class="bx" x="10" y="158" width="140" height="62" rx="6"/><text class="t" x="80.0" y="175.0" text-anchor="middle">ENM files</text><text class="s" x="80.0" y="191.0" text-anchor="middle">import existing</text><text class="s" x="80.0" y="205.0" text-anchor="middle">Site Basic / Equipment</text><rect class="grp" x="178" y="22" width="420" height="226" rx="8"/><text class="gl" x="190" y="38">IN THE BROWSER — NOTHING IS UPLOADED</text><rect class="bx" x="196" y="104" width="118" height="64" rx="6"/><text class="t" x="255.0" y="129.0" text-anchor="middle">Parser &amp; form</text><text class="s" x="255.0" y="145.0" text-anchor="middle">sites, VLANs, IPs</text><rect class="ba" x="334" y="92" width="128" height="88" rx="6"/><text class="t" x="398.0" y="115.0" text-anchor="middle">Validation engine</text><text class="s" x="398.0" y="131.0" text-anchor="middle">VLAN · IP · gateway</text><text class="s" x="398.0" y="145.0" text-anchor="middle">RI port · naming</text><text class="s" x="398.0" y="159.0" text-anchor="middle">checked twice</text><rect class="bx" x="482" y="104" width="102" height="64" rx="6"/><text class="t" x="533.0" y="122.0" text-anchor="middle">XML generator</text><text class="s" x="533.0" y="138.0" text-anchor="middle">builder or</text><text class="s" x="533.0" y="152.0" text-anchor="middle">project template</text><rect class="bd" x="626" y="96" width="144" height="82" rx="6"/><text class="tw" x="698.0" y="116.0" text-anchor="middle">ZIP per site</text><text class="sw" x="698.0" y="132.0" text-anchor="middle">Site Basic</text><text class="sw" x="698.0" y="146.0" text-anchor="middle">Site Equipment</text><text class="sw" x="698.0" y="160.0" text-anchor="middle">RBS Summary</text><path class="ar" d="M150,81 L196,124" marker-end="url(#ah-rbs)"/><path class="ar" d="M150,189 L196,150" marker-end="url(#ah-rbs)"/><path class="ar" d="M314,136 L334,136" marker-end="url(#ah-rbs)"/><path class="ar" d="M462,136 L482,136" marker-end="url(#ah-rbs)"/><path class="ar" d="M584,136 L626,136" marker-end="url(#ah-rbs)"/><path class="ar" d="M398,180 L398,214 L255,214 L255,170" marker-end="url(#ah-rbs)"/><text class="nt" x="326" y="232" text-anchor="middle">errors shown in plain words, files blocked until fixed</text></svg><figcaption>RBS Site Script Generator — architecture</figcaption></figure>
+
+    <h2>Checks that block generation</h2>
+    <ul>
+      <li>The same VLAN used twice on one Ethernet port (a known commit failure on the node).</li>
+      <li>Invalid IP or prefix, network or broadcast address used as a host, duplicate IPs, gateway outside the subnet.</li>
+      <li>Baseband RI ports that don't exist or are used twice; duplicate router, VLAN port, sector, or unit names.</li>
+      <li>Spaces or invalid characters in node names, MO ids, or file names.</li>
+      <li>The upgrade package is never guessed — the RBS Summary file is only written when it is provided.</li>
+    </ul>
 
     <h2>My contribution</h2>
-    <p>I designed and built the tool from my own field integration experience, tested it on live integrations, and introduced it to the customer project team.</p>
+    <p>I designed and built the tool from my own field integration experience, tested it on live integrations, and introduced it to the customer project team. It also includes a file checker for any existing script and a list of MoShell commands to verify transport, NTP, and radios after integration.</p>
 
-    <h2>Verified impact</h2>
-    <p>The first live integrations using the tool succeeded, and the customer project manager asked to use it for every remaining site:</p>
+    <h2>Impact</h2>
+    <p>The first live integrations using the tool succeeded, and the customer project manager asked to use it on every remaining site:</p>
     <div class="quote">“It brought great value to our Customer, where integration time was reduced significantly, and human errors are avoided… let’s use it for all remaining sites.”<span>— Customer Project Manager, Ericsson</span></div>
-    <div class="quote">“Your commitment and extended support have made a real difference.”<span>— Line Manager, Vendor Enablement Middle East, Ericsson</span></div>
-    <p style="font-size:0.85rem">Screenshots are not shown because the tool works with customer network data.</p>
+    <p><strong>Before vs. after:</strong> no timed before/after measurement has been recorded yet, so this page reports the customer's assessment rather than a number.</p>
+    <p style="font-size:0.85rem">All screenshots use made-up demo data. No customer site names, IPs, or files are shown.</p>
 
     <p style="margin-top:36px"><a class="btn btn-primary" href="devops.html">← Back to case studies</a></p>
   </div>

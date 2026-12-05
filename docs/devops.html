@@ -450,6 +450,19 @@
   .case ul{padding-left:20px;display:grid;gap:6px;}
   .case .quote{border-left:3px solid var(--amber);background:#FFF7EC;padding:16px 20px;border-radius:0 6px 6px 0;margin:12px 0;color:var(--ink);font-family:'Space Grotesk',sans-serif;font-size:1.05rem;}
   .case .quote span{display:block;font-family:'Inter',sans-serif;font-size:0.82rem;color:var(--ink-soft);margin-top:6px;}
+  .diagram{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px;margin:14px 0;overflow-x:auto;}
+  .diagram svg{display:block;width:100%;min-width:680px;height:auto;}
+  .diagram figcaption{font-size:0.78rem;color:var(--ink-soft);margin-top:8px;font-family:'IBM Plex Mono',monospace;}
+  .dg .bx{fill:#fff;stroke:#C7CCDA;stroke-width:1.2;} .dg .ba{fill:#FFF7EC;stroke:#F2A64B;stroke-width:1.4;} .dg .bd{fill:#0F1A38;}
+  .dg .t{font:600 13px 'Space Grotesk',sans-serif;fill:#0F1A38;} .dg .tw{font:600 13px 'Space Grotesk',sans-serif;fill:#fff;}
+  .dg .s{font:11px 'Inter',sans-serif;fill:#4A5164;} .dg .sw{font:11px 'Inter',sans-serif;fill:#C7CCDA;}
+  .dg .grp{fill:#F6FBFA;stroke:#3FA9A0;stroke-width:1.2;stroke-dasharray:5 4;} .dg .gl{font:600 10px 'IBM Plex Mono',monospace;fill:#1E7460;letter-spacing:0.08em;}
+  .dg .ar{stroke:#B9701F;stroke-width:1.6;fill:none;} .dg .al,.dg .nt{font:11px 'Inter',sans-serif;fill:#4A5164;}
+  .shot{margin:14px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;}
+  .shot img{display:block;width:100%;height:auto;}
+  .shot figcaption{font-size:0.8rem;color:var(--ink-soft);padding:10px 14px;border-top:1px solid var(--line);}
+  .shot-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:760px){.shot-grid{grid-template-columns:1fr;}}
   .facts-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:20px 0;}
   @media(max-width:640px){.facts-row{grid-template-columns:1fr;}}
   .facts-row div{background:#fff;padding:14px 16px;font-size:0.86rem;color:var(--ink-soft);}
@@ -476,7 +489,7 @@
 <header class="hero" id="top">
   <div class="wrap" style="grid-template-columns:1fr;">
     <div>
-      <span class="eyebrow">GOOGLE CLOUD ACE · KCNA · 5 ANDROID APPS</span>
+      <span class="eyebrow">GOOGLE CLOUD ACE · KCNA · FIELD TOOLS · ANDROID APPS</span>
       <h1>Cloud, Software &amp; Automation</h1>
       <div class="title-line">Nour Gad · Telecom engineer who builds software</div>
       <p class="lede" style="max-width:720px;">Alongside my telecom work I build tools and products: field-automation tools used on live projects, Android apps I take from idea to store, and cloud projects that back them. My cloud skills come from <strong>certified training and hands-on labs</strong> — not production operations — and this page shows exactly what I've built.</p>
@@ -499,14 +512,16 @@
     </div>
     <div class="proj">
       <h3>RBS Site Script Generator <span class="lab">In field use</span></h3>
-      <p>Turns site data — nodes, interfaces, VLANs, IPs — into validated Ericsson auto-integration scripts, so they load first time.</p>
-      <div class="meta"><span class="tag">JavaScript</span><span class="tag">XML generation</span><span class="tag">Validation</span></div>
+      <p>Turns the TRM IP plan into validated Ericsson auto-integration scripts for many sites at once, so they load first time.</p>
+      <figure class="shot"><img src="img/rbs-quick.webp" alt="RBS Site Script Generator quick mode with three demo sites, one flagged with errors" loading="lazy" width="1400" height="1005"><figcaption>Quick mode with made-up demo sites. DEMO003 is blocked until its errors are fixed.</figcaption></figure>
+      <div class="meta"><span class="tag">JavaScript</span> <span class="tag">XML generation</span> <span class="tag">Validation</span></div>
       <div class="links"><a href="case-rbs.html">Read case study →</a></div>
     </div>
     <div class="proj">
       <h3>MOP Generator <span class="lab">Live · GitHub Pages</span></h3>
-      <p>Generates site installation Methods of Procedure for RAN and microwave (TRM) work, for any country.</p>
-      <div class="meta"><span class="tag">JavaScript</span><span class="tag">Excel / PDF</span><span class="tag">GitHub Actions</span></div>
+      <p>Builds a time-phased installation MOP for RAN and microwave (TRM) work, for any country, and exports it to Excel or PDF.</p>
+      <figure class="shot"><img src="img/mop-ran.webp" alt="MOP Generator RAN mode showing site types and a two-day timeline" loading="lazy" width="1400" height="900"><figcaption>RAN mode with the default example setup.</figcaption></figure>
+      <div class="meta"><span class="tag">JavaScript</span> <span class="tag">Excel / PDF</span> <span class="tag">GitHub Actions</span></div>
       <div class="links"><a href="case-mop.html">Read case study →</a><a href="https://github.com/nourGAD/MOP-generator" target="_blank" rel="noopener">Repository →</a></div>
     </div>
     <p style="color:var(--ink-soft);font-size:0.9rem">More tools — Field Fix Book, ASP Productivity Dashboard, AI Site Photo QA, FieldOps — are on the <a href="./#tools" style="color:var(--navy-900)">telecom portfolio</a>.</p>
@@ -519,7 +534,7 @@
     <div class="section-head">
       <span class="eyebrow">02 — Mobile Apps</span>
       <h2>Android apps I build and publish</h2>
-      <p>Independent products, taken from idea through build, backend, store listing, and release.</p>
+      <p>Independent products, taken from idea through build, backend, and store listing. <strong>Status today:</strong> CV Match is in Google Play closed testing, the pharmacy app runs as a pilot (APK and web), and Qetaatak, Sahtein, and PDF Toolkit are pre-release or in development.</p>
     </div>
     <div class="app-grid">
       <article class="app">
@@ -529,7 +544,7 @@
             <h3>CV Match</h3>
             <span class="app-sub">Resume &amp; cover letter builder · Android</span>
           </div>
-          <span class="badge live">Google Play · v1.3</span>
+          <span class="badge live">Google Play · closed testing · v1.3</span>
         </div>
         <p>Tailors a CV and cover letter to a specific job. Enter the target role, upload a CV or follow a guided template, and get documents written for that posting.</p>
         <ul>
@@ -539,7 +554,7 @@
           <li>Job-application reminders, share a job post straight into the app, cover-letter tones, CV length check, and backup</li>
           <li>In-app update notices; release builds produced by a GitHub Actions pipeline</li>
         </ul>
-        <div class="tags"><span class="tag">React Native (Expo)</span><span class="tag">DOCX / PDF export</span><span class="tag">GitHub Actions</span></div>
+        <div class="tags"><span class="tag">React Native (Expo)</span> <span class="tag">DOCX / PDF export</span> <span class="tag">GitHub Actions</span></div>
         <div class="links"><a href="cv-match/privacy.html">Privacy policy →</a></div>
       </article>
       <article class="app">
@@ -549,7 +564,7 @@
             <h3>Qetaatak <span lang="ar" dir="rtl" class="ar">قطعتك</span></h3>
             <span class="app-sub">Multi-category marketplace · Android</span>
           </div>
-          <span class="badge proto">Ready for Google Play</span>
+          <span class="badge proto">Pre-release</span>
         </div>
         <p>Started as a car spare-parts marketplace and grew into a multi-category one — cars and parts, phones, appliances, furniture, beauty, real estate, and more. Users post their own listings, and search also compares prices from other online stores.</p>
         <ul>
@@ -559,7 +574,7 @@
           <li>Price comparison across external stores — sort by cheapest or most trusted</li>
           <li>Featured listings as a revenue model; fully bilingual Arabic / English</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">Supabase</span><span class="tag">Search aggregation</span><span class="tag">Transactional email</span><span class="tag">AR / EN</span></div>
+        <div class="tags"><span class="tag">Flutter</span> <span class="tag">Supabase</span> <span class="tag">Search aggregation</span> <span class="tag">Transactional email</span> <span class="tag">AR / EN</span></div>
         <div class="links"><a href="qetaatak/privacy.html">Privacy policy →</a></div>
       </article>
       <article class="app app-wide">
@@ -586,7 +601,7 @@
             <li>Customer list, direct messages, and broadcast offers</li>
           </ul>
         </div>
-        <div class="tags"><span class="tag">Supabase</span><span class="tag">Firebase Cloud Messaging</span><span class="tag">Excel import</span><span class="tag">AR / EN</span></div>
+        <div class="tags"><span class="tag">Supabase</span> <span class="tag">Firebase Cloud Messaging</span> <span class="tag">Excel import</span> <span class="tag">AR / EN</span></div>
       </article>
     </div>
     <div class="also"><strong>Also in progress:</strong> Sahtein — a bilingual calorie &amp; diet tracker (<a href="sahtein/privacy.html">privacy</a>) · PDF Toolkit — offline PDF tools that never upload your files (<a href="https://nourgad.github.io/pdf-toolkit-privacy/" target="_blank" rel="noopener">privacy</a>).</div>
@@ -603,31 +618,31 @@
 
     <div class="proj">
       <h3>Portfolio-as-Code <span class="lab">Open source</span></h3>
-      <p>This site, run like a production service: containerised, deployable to Kubernetes or Cloud Run, with every push checked by CI.</p>
-      <div class="flow"><div class="step"><b>git push</b>main branch</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>GitHub Actions</b>HTML lint · link check</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>IaC checks</b>kubeconform · terraform validate</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Docker build</b>non-root NGINX</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Smoke test + Trivy</b>health check · CVE scan</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>GHCR</b>image published</div></div>
-      <div class="meta"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Terraform</span><span class="tag">GitHub Actions</span><span class="tag">Trivy</span></div>
+      <p>A production-style pipeline for this site. It is served on GitHub Pages; the container image is built, tested, scanned, and published on every push, and the Kubernetes and Terraform (Cloud Run) files are validated in CI but not hosted.</p>
+      <figure class="diagram"><svg class="dg" viewBox="0 0 780 250" role="img" aria-label="Portfolio-as-Code — production-style pipeline"><defs><marker id="ah-pac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B9701F"/></marker></defs><rect class="bx" x="10" y="86" width="104" height="56" rx="6"/><text class="t" x="62.0" y="107.0" text-anchor="middle">git push</text><text class="s" x="62.0" y="123.0" text-anchor="middle">main branch</text><rect class="grp" x="138" y="22" width="300" height="172" rx="8"/><text class="gl" x="150" y="38">GITHUB ACTIONS · EVERY PUSH</text><rect class="bx" x="154" y="46" width="128" height="52" rx="6"/><text class="t" x="218.0" y="65.0" text-anchor="middle">HTML lint</text><text class="s" x="218.0" y="81.0" text-anchor="middle">link check</text><rect class="bx" x="296" y="46" width="128" height="52" rx="6"/><text class="t" x="360.0" y="65.0" text-anchor="middle">kubeconform</text><text class="s" x="360.0" y="81.0" text-anchor="middle">K8s manifests</text><rect class="bx" x="154" y="118" width="128" height="58" rx="6"/><text class="t" x="218.0" y="140.0" text-anchor="middle">Docker build</text><text class="s" x="218.0" y="156.0" text-anchor="middle">non-root NGINX</text><rect class="ba" x="296" y="118" width="128" height="58" rx="6"/><text class="t" x="360.0" y="140.0" text-anchor="middle">Smoke test</text><text class="s" x="360.0" y="156.0" text-anchor="middle">+ Trivy CVE scan</text><rect class="bd" x="462" y="86" width="128" height="56" rx="6"/><text class="tw" x="526.0" y="107.0" text-anchor="middle">GHCR</text><text class="sw" x="526.0" y="123.0" text-anchor="middle">image published</text><rect class="ba" x="616" y="40" width="154" height="56" rx="6"/><text class="t" x="693.0" y="61.0" text-anchor="middle">GitHub Pages</text><text class="s" x="693.0" y="77.0" text-anchor="middle">live site</text><rect class="bx" x="616" y="124" width="154" height="70" rx="6"/><text class="t" x="693.0" y="145.0" text-anchor="middle">K8s + Terraform</text><text class="s" x="693.0" y="161.0" text-anchor="middle">validated in CI,</text><text class="s" x="693.0" y="175.0" text-anchor="middle">not hosted</text><path class="ar" d="M114,114 L154,72" marker-end="url(#ah-pac)"/><path class="ar" d="M114,114 L154,147" marker-end="url(#ah-pac)"/><path class="ar" d="M282,147 L296,147" marker-end="url(#ah-pac)"/><path class="ar" d="M424,147 L462,124" marker-end="url(#ah-pac)"/><path class="ar" d="M590,124 L616,150" marker-end="url(#ah-pac)"/><path class="ar" d="M62,86 L62,10 L693,10 L693,40" marker-end="url(#ah-pac)"/><text class="nt" x="560" y="26" text-anchor="start">deployed from the repo</text><text class="nt" x="390" y="232" text-anchor="middle">Terraform validate also runs in CI against the Cloud Run module</text></svg><figcaption>Portfolio-as-Code — production-style pipeline</figcaption></figure>
+      <div class="meta"><span class="tag">Docker</span> <span class="tag">Kubernetes</span> <span class="tag">Terraform</span> <span class="tag">GitHub Actions</span> <span class="tag">Trivy</span></div>
       <div class="links"><a href="https://github.com/nourGAD/portfolio" target="_blank" rel="noopener">Repository →</a><a href="https://github.com/nourGAD/portfolio/actions" target="_blank" rel="noopener">CI runs →</a></div>
     </div>
 
     <div class="proj">
       <h3>CI/CD for Android Releases <span class="lab">In use</span></h3>
       <p>GitHub Actions pipelines that build my signed Android App Bundles, replacing a paid cloud build service once its free quota ran out.</p>
-      <div class="flow"><div class="step"><b>Push / tag</b>app repository</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>GitHub Actions</b>build runner</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Signing</b>keystore from encrypted secrets</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Signed .aab</b>build artifact</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Google Play Console</b>internal &amp; closed testing</div></div>
-      <div class="meta"><span class="tag">GitHub Actions</span><span class="tag">Android builds</span><span class="tag">Secrets</span></div>
+      <figure class="diagram"><svg class="dg" viewBox="0 0 780 170" role="img" aria-label="CI/CD for Android releases"><defs><marker id="ah-and" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B9701F"/></marker></defs><rect class="bx" x="10" y="54" width="132" height="62" rx="6"/><text class="t" x="76.0" y="78.0" text-anchor="middle">App repository</text><text class="s" x="76.0" y="94.0" text-anchor="middle">push or tag</text><rect class="grp" x="168" y="18" width="300" height="132" rx="8"/><text class="gl" x="180" y="34">GITHUB ACTIONS RUNNER</text><rect class="bx" x="184" y="54" width="126" height="62" rx="6"/><text class="t" x="247.0" y="78.0" text-anchor="middle">Build</text><text class="s" x="247.0" y="94.0" text-anchor="middle">Flutter / React Native</text><rect class="ba" x="326" y="54" width="126" height="62" rx="6"/><text class="t" x="389.0" y="71.0" text-anchor="middle">Sign</text><text class="s" x="389.0" y="87.0" text-anchor="middle">keystore from</text><text class="s" x="389.0" y="101.0" text-anchor="middle">encrypted secrets</text><rect class="bd" x="494" y="54" width="120" height="62" rx="6"/><text class="tw" x="554.0" y="78.0" text-anchor="middle">Signed .aab</text><text class="sw" x="554.0" y="94.0" text-anchor="middle">build artifact</text><rect class="bx" x="640" y="54" width="130" height="62" rx="6"/><text class="t" x="705.0" y="71.0" text-anchor="middle">Play Console</text><text class="s" x="705.0" y="87.0" text-anchor="middle">internal &amp;</text><text class="s" x="705.0" y="101.0" text-anchor="middle">closed testing</text><path class="ar" d="M142,85 L184,85" marker-end="url(#ah-and)"/><path class="ar" d="M310,85 L326,85" marker-end="url(#ah-and)"/><path class="ar" d="M452,85 L494,85" marker-end="url(#ah-and)"/><path class="ar" d="M614,85 L640,85" marker-end="url(#ah-and)"/></svg><figcaption>CI/CD for Android releases</figcaption></figure>
+      <div class="meta"><span class="tag">GitHub Actions</span> <span class="tag">Android builds</span> <span class="tag">Secrets</span></div>
       <p style="margin-top:10px;font-size:0.82rem">App repositories are private.</p>
     </div>
 
     <div class="proj">
       <h3>App Backends <span class="lab">In use</span></h3>
       <p>Serverless backends behind my apps: Supabase for data, auth, and storage; Firebase for push notifications; and a Google Cloud service for AI meal logging with per-user and app-wide daily limits to control cost.</p>
-      <div class="flow"><div class="step"><b>Android app</b>Flutter / React Native</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Supabase</b>Postgres · auth · storage</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Firebase</b>push notifications</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Google Cloud</b>AI logging · usage limits</div></div>
-      <div class="meta"><span class="tag">Supabase</span><span class="tag">PostgreSQL</span><span class="tag">Firebase</span><span class="tag">Google Cloud</span></div>
+      <figure class="diagram"><svg class="dg" viewBox="0 0 780 240" role="img" aria-label="App backends"><defs><marker id="ah-be" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B9701F"/></marker></defs><rect class="bd" x="10" y="86" width="150" height="66" rx="6"/><text class="tw" x="85.0" y="112.0" text-anchor="middle">Android apps</text><text class="sw" x="85.0" y="128.0" text-anchor="middle">Flutter · React Native</text><rect class="bx" x="250" y="14" width="200" height="62" rx="6"/><text class="t" x="350.0" y="31.0" text-anchor="middle">Supabase</text><text class="s" x="350.0" y="47.0" text-anchor="middle">auth · Postgres + row-level</text><text class="s" x="350.0" y="61.0" text-anchor="middle">security · storage</text><rect class="bx" x="250" y="92" width="200" height="52" rx="6"/><text class="t" x="350.0" y="111.0" text-anchor="middle">Firebase Cloud Messaging</text><text class="s" x="350.0" y="127.0" text-anchor="middle">push notifications</text><rect class="ba" x="250" y="160" width="200" height="64" rx="6"/><text class="t" x="350.0" y="178.0" text-anchor="middle">Google Cloud service</text><text class="s" x="350.0" y="194.0" text-anchor="middle">AI meal logging</text><text class="s" x="350.0" y="208.0" text-anchor="middle">per-user + daily limits</text><rect class="bx" x="560" y="160" width="200" height="64" rx="6"/><text class="t" x="660.0" y="196.0" text-anchor="middle">AI model API</text><path class="ar" d="M160,104 L250,46" marker-end="url(#ah-be)"/><path class="ar" d="M160,119 L250,118" marker-end="url(#ah-be)"/><path class="ar" d="M160,134 L250,190" marker-end="url(#ah-be)"/><path class="ar" d="M450,192 L560,192" marker-end="url(#ah-be)"/></svg><figcaption>App backends</figcaption></figure>
+      <div class="meta"><span class="tag">Supabase</span> <span class="tag">PostgreSQL</span> <span class="tag">Firebase</span> <span class="tag">Google Cloud</span></div>
     </div>
 
     <div class="proj">
       <h3>Labs &amp; certified training <span class="lab">Training</span></h3>
       <p>Hands-on labs from the NTI DevOps program, the Google Cloud PCA cohort, and KCNA preparation — including OpenStack VM environments for packet core components, containers, CI/CD, and infrastructure as code.</p>
-      <div class="meta"><span class="tag">OpenStack</span><span class="tag">Kubernetes</span><span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Jenkins</span></div>
+      <div class="meta"><span class="tag">OpenStack</span> <span class="tag">Kubernetes</span> <span class="tag">Terraform</span> <span class="tag">Ansible</span> <span class="tag">Jenkins</span></div>
     </div>
   </div>
 </section>
@@ -642,12 +657,12 @@
       <div class="skill-box">
         <h3>Used in my projects</h3>
         <span class="note">In the apps and projects on this page</span>
-        <div class="tags"><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">React Native</span><span class="tag">Flutter</span><span class="tag">Python</span><span class="tag">Supabase / PostgreSQL</span><span class="tag">Firebase</span><span class="tag">Google Cloud</span><span class="tag">Docker</span><span class="tag">Kubernetes manifests</span><span class="tag">GitHub Actions</span><span class="tag">Linux</span></div>
+        <div class="tags"><span class="tag">JavaScript</span> <span class="tag">React</span> <span class="tag">React Native</span> <span class="tag">Flutter</span> <span class="tag">Python</span> <span class="tag">Supabase / PostgreSQL</span> <span class="tag">Firebase</span> <span class="tag">Google Cloud</span> <span class="tag">Docker</span> <span class="tag">Kubernetes manifests</span> <span class="tag">GitHub Actions</span> <span class="tag">Linux</span></div>
       </div>
       <div class="skill-box">
         <h3>Training &amp; labs</h3>
         <span class="note">Courses, labs, and certification prep</span>
-        <div class="tags"><span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Jenkins</span><span class="tag">OpenStack</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Helm</span></div>
+        <div class="tags"><span class="tag">Terraform</span> <span class="tag">Ansible</span> <span class="tag">Jenkins</span> <span class="tag">OpenStack</span> <span class="tag">AWS</span> <span class="tag">Azure</span> <span class="tag">Helm</span></div>
       </div>
     </div>
     <p style="margin-top:20px;color:var(--ink-soft);font-size:0.92rem">Certifications and what I'm studying now are listed once, on the <a href="./#credentials" style="color:var(--navy-900);font-weight:600">telecom portfolio</a>.</p>
