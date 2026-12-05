@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nour Gad — Senior RAN Engineer, Technical PM &amp; Cloud/DevOps</title>
-<meta name="description" content="Nour Gad — PMP®-certified Senior RAN Engineer and Technical Project Manager at Ericsson MMEA. 10+ years of 2G–5G delivery across 12 countries, Google Cloud ACE and KCNA certified, building field automation tools and mobile apps.">
+<title>Nour Gad — Senior RAN Engineer &amp; Technical Delivery</title>
+<meta name="description" content="Nour Gad — PMP®-certified Senior RAN Engineer at Ericsson MMEA. 10+ years of 2G–5G field delivery, integration, and technical training across 12 countries in the Middle East & Africa.">
 <meta name="author" content="Nour Gad">
 <meta name="theme-color" content="#0A1128">
 <link rel="canonical" href="https://nourgad.github.io/portfolio/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Nour Gad — Senior RAN Engineer, Technical PM &amp; Cloud/DevOps">
-<meta property="og:description" content="10+ years of telecom delivery across the Middle East &amp; Africa. PMP®, Google Cloud ACE, KCNA. Building automation for field operations.">
+<meta property="og:title" content="Nour Gad — Senior RAN Engineer &amp; Technical Delivery">
+<meta property="og:description" content="Nour Gad — PMP®-certified Senior RAN Engineer at Ericsson MMEA. 10+ years of 2G–5G field delivery, integration, and technical training across 12 countries in the Middle East & Africa.">
 <meta property="og:url" content="https://nourgad.github.io/portfolio/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A1128'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23F2A64B'%3ENG%3C/text%3E%3C/svg%3E">
@@ -22,13 +22,13 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nour Gad",
-  "jobTitle": "Senior RAN Engineer & Technical Project Manager",
+  "jobTitle": "Senior RAN Engineer — ASP Mentor & Certifier",
   "worksFor": {"@type": "Organization", "name": "Ericsson"},
   "address": {"@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG"},
   "email": "mailto:nour0gad@gmail.com",
   "url": "https://nourgad.github.io/portfolio/",
   "sameAs": ["https://linkedin.com/in/nour-gad", "https://github.com/nourGAD"],
-  "knowsAbout": ["LTE", "5G RAN", "Site Integration", "Project Management", "Google Cloud", "Kubernetes", "DevOps", "Mobile App Development"]
+  "knowsAbout": ["LTE", "5G RAN", "Site Integration", "Commissioning", "Technical Training", "Project Management"]
 }
 </script>
 <style>
@@ -399,6 +399,36 @@
     section{padding:24px 0;}
     .job,.tool,.app,.path-col,.proj-card,.cert-row{break-inside:avoid;}
   }
+
+  /* ===== v3 additions ===== */
+  .highlights{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:6px 0 18px;}
+  @media(max-width:760px){.highlights{grid-template-columns:repeat(2,1fr);}}
+  .hl{background:var(--slate-50);padding:14px 16px;}
+  .hl b{display:block;font-family:'Space Grotesk',sans-serif;font-size:1.25rem;color:var(--navy-900);}
+  .hl span{font-size:0.78rem;color:var(--ink-soft);line-height:1.4;display:block;margin-top:2px;}
+  .assign{background:var(--slate-50);border:1px dashed var(--slate-300);border-radius:4px;padding:12px 16px;margin:0 0 16px;font-size:0.9rem;color:var(--ink-soft);}
+  .assign strong{color:var(--ink);}
+  .facts{display:grid;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line-dark);}
+  .facts div{font-size:0.84rem;color:var(--slate-300);}
+  .facts .eyebrow{display:block;margin-bottom:2px;}
+  .also{margin-top:20px;padding:16px 20px;background:#fff;border:1px solid var(--line);border-radius:6px;font-size:0.9rem;color:var(--ink-soft);}
+  .also strong{color:var(--ink);}
+  .also a{color:var(--navy-900);font-weight:600;text-decoration:none;border-bottom:1px solid var(--amber);}
+  .cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;}
+  @media(max-width:760px){.cert-grid{grid-template-columns:1fr;}}
+  .cert-grid .cert-row{border-bottom:1px solid var(--line);}
+  @media(min-width:761px){.cert-grid .cert-row:nth-child(odd){border-right:1px solid var(--line);}}
+  .devops-cta{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:28px;background:var(--navy-950);color:#fff;border-radius:6px;padding:22px 26px;}
+  .devops-cta p{color:var(--slate-300);font-size:0.92rem;margin-top:4px;max-width:620px;}
+  .devops-cta h3{font-size:1.1rem;}
+  .navlinks .ext{color:var(--teal);}
+  .skill-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  @media(max-width:760px){.skill-cols{grid-template-columns:1fr;}}
+  .skill-box{background:#fff;border:1px solid var(--line);border-radius:6px;padding:22px;}
+  .skill-box h3{font-size:1rem;margin-bottom:4px;}
+  .skill-box .note{font-size:0.8rem;color:var(--ink-soft);margin-bottom:12px;display:block;}
+  .back{color:var(--slate-300);font-size:0.86rem;text-decoration:none;}
+  .back:hover{color:var(--amber-soft);}
 </style>
 </head>
 <body>
@@ -406,17 +436,16 @@
 
 <nav aria-label="Primary">
   <div class="wrap">
-    <a class="brand" href="#top">Nour Gad<span>.</span></a>
+    <a class="brand" href="./">Nour Gad<span>.</span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="navlinks">MENU</button>
     <ul class="navlinks" id="navlinks">
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#apps">Apps</a></li>
-      <li><a href="#tools">Tools</a></li>
-      <li><a href="#projects">Delivery</a></li>
       <li><a href="#recognition">Recognition</a></li>
-      <li><a href="#learning">Learning</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#apps">Apps</a></li>
+      <li><a href="#credentials">Credentials</a></li>
+      <li><a href="devops.html" class="ext">Cloud &amp; DevOps ↗</a></li>
       <li><a href="#contact" class="cv">Get in touch</a></li>
     </ul>
   </div>
@@ -426,24 +455,23 @@
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <span class="eyebrow">PMP® · GOOGLE CLOUD ACE · KCNA</span>
+      <span class="eyebrow">PMP® · 10+ YEARS · 12 COUNTRIES</span>
       <h1>Nour Gad</h1>
-      <div class="title-line">Senior RAN Engineer · Technical Project Manager · Cloud &amp; DevOps</div>
-      <p class="lede"><strong>10+ years</strong> delivering 2G–5G networks, field integration, and engineer training across <strong>12 countries in the Middle East &amp; Africa</strong> — and building the field automation tools and mobile apps that turn that experience into software.</p>
+      <div class="title-line">Senior RAN Engineer · Field Delivery &amp; Technical Training</div>
+      <p class="lede">I help operators and partner teams across the <strong>Middle East &amp; Africa</strong> install, integrate, and commission 4G/5G sites right the first time — through hands-on mentoring, <strong>100+ engineers trained</strong>, and tools that remove manual work from the field.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="mailto:nour0gad@gmail.com">Email Me</a>
         <a class="btn btn-ghost" href="https://linkedin.com/in/nour-gad" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn btn-ghost" href="https://github.com/nourGAD" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="#recognition">What managers say</a>
       </div>
       <div class="tagpills">
         <span class="pill">LTE / 5G RAN</span>
         <span class="pill">INTEGRATION &amp; COMMISSIONING</span>
-        <span class="pill">MULTI-VENDOR</span>
+        <span class="pill">ASP MENTORING &amp; CERTIFICATION</span>
         <span class="pill">TECHNICAL TRAINING</span>
-        <span class="pill">GCP · KUBERNETES · IaC</span>
-        <span class="pill">MOBILE APPS</span>
+        <span class="pill">FIELD AUTOMATION</span>
       </div>
-      <div class="avail"><span class="led" aria-hidden="true"></span>Based in Cairo · Open to RAN, Technical PM &amp; Cloud/DevOps roles</div>
+      <div class="avail"><span class="led" aria-hidden="true"></span>Based in Cairo · Open to RAN delivery, implementation &amp; technical PM roles — Egypt, the Gulf, or remote</div>
     </div>
     <div>
       <svg class="netviz" viewBox="0 0 460 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Delivery footprint radiating from Cairo across the Middle East and Africa">
@@ -508,21 +536,21 @@
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">01 — About</span>
-      <h2>Field-proven telecom delivery, now paired with cloud &amp; automation</h2>
+      <h2>Between the field and the program</h2>
     </div>
 
     <div class="stat-row">
       <div class="stat"><div class="num">10+</div><div class="label">Years in Telecom</div></div>
       <div class="stat"><div class="num">12</div><div class="label">Countries Delivered</div></div>
       <div class="stat"><div class="num">100+</div><div class="label">Engineers Trained</div></div>
-      <div class="stat"><div class="num">2G→5G</div><div class="label">Every RAN Generation</div></div>
+      <div class="stat"><div class="num">70+</div><div class="label">Sites / Week Supported</div></div>
     </div>
 
     <div class="about-grid">
       <div class="about-text">
-        <p>I'm a <strong>PMP®-certified Senior RAN Engineer and Technical Project Manager</strong> at <strong>Ericsson MMEA</strong>, where I mentor and certify the partner (ASP) teams that install, integrate, and commission radio sites across the Middle East &amp; Africa.</p>
-        <p>My work sits between the field and the program: leading multi-team rollouts, resolving integration and commissioning issues across <strong>Ericsson, Huawei, and Nokia</strong> environments, and turning that knowledge into training that field engineers can act on — 100+ engineers trained across the region, on-site and remote, in Arabic and English. I've worked across every generation from 2G to 5G, including research and testing work on 6G.</p>
-        <p>Alongside delivery, I build the <strong>tools my teams actually use</strong> — MOP generators, productivity dashboards, and QA workflows — and I'm certified in <strong>Google Cloud (ACE)</strong> and <strong>Kubernetes (KCNA)</strong>, bringing DevOps practice into telecom operations. Outside work, I design and ship my own <strong>mobile apps</strong> for Google Play.</p>
+        <p>I'm a <strong>PMP®-certified Senior RAN Engineer</strong> at <strong>Ericsson MMEA</strong>, where I mentor and certify the partner (ASP) teams that install, integrate, and commission radio sites across the Middle East &amp; Africa.</p>
+        <p>My day-to-day is the work between the field and the program: supporting rollout teams in many markets at once, solving integration and commissioning issues across <strong>Ericsson, Huawei, and Nokia</strong> environments, and turning what I see on site into training engineers can act on. I've worked on every generation from 2G to 5G, including 6G research and testing.</p>
+        <p>When a task in the field is slow or error-prone, I build a tool for it — MOP and integration-script generators, productivity dashboards, photo QA — and I ship my own Android apps on the side.</p>
         <div class="edu">
           <span class="eyebrow">Education</span>
           Bachelor of Engineering — Electronics &amp; Communications Engineering, 2014
@@ -532,25 +560,19 @@
       <div class="country-panel">
         <span class="eyebrow">Coverage</span>
         <div class="country-list">
-          <span class="country-chip">EGYPT</span>
-          <span class="country-chip">KSA</span>
-          <span class="country-chip">UAE</span>
-          <span class="country-chip">JORDAN</span>
-          <span class="country-chip">PALESTINE</span>
-          <span class="country-chip">LEBANON</span>
-          <span class="country-chip">TÜRKİYE</span>
-          <span class="country-chip">SOUTH AFRICA</span>
-          <span class="country-chip">ANGOLA</span>
-          <span class="country-chip">OMAN</span>
-          <span class="country-chip">ZAMBIA</span>
-          <span class="country-chip">DJIBOUTI</span>
+          <span class="country-chip">EGYPT</span><span class="country-chip">KSA</span><span class="country-chip">UAE</span>
+          <span class="country-chip">JORDAN</span><span class="country-chip">PALESTINE</span><span class="country-chip">LEBANON</span>
+          <span class="country-chip">TÜRKİYE</span><span class="country-chip">SOUTH AFRICA</span><span class="country-chip">ANGOLA</span>
+          <span class="country-chip">OMAN</span><span class="country-chip">ZAMBIA</span><span class="country-chip">DJIBOUTI</span>
         </div>
-        <div class="legend">
-          <span><span class="dot onsite"></span>On-site and remote — daily support across all markets</span>
-        </div>
+        <div class="legend"><span><span class="dot onsite"></span>On-site and remote — daily support across all markets</span></div>
         <div class="operators">
           <span class="eyebrow">Operators served</span>
           <p>STC · Mobily · Zain · du · Umniah · MTN · Unitel · Jawwal · Orange</p>
+        </div>
+        <div class="facts">
+          <div><span class="eyebrow">Languages</span>Arabic (native) · English (professional)</div>
+          <div><span class="eyebrow">Availability</span>Egypt, the Gulf, or remote · regional travel</div>
         </div>
       </div>
     </div>
@@ -569,19 +591,30 @@
       <article class="job current">
         <div class="job-head">
           <h3>ASP Mentor &amp; Certifier — Senior RAN Engineer</h3>
-          <span class="dates">2019 — Present</span>
+          <span class="dates">Jan 2019 — Present</span>
         </div>
         <div class="org">Ericsson <span>· MMEA (Middle East &amp; Africa) · Cairo-based, regional</span></div>
+
+        <div class="highlights">
+          <div class="hl"><b>100+</b><span>field engineers trained and certified</span></div>
+          <div class="hl"><b>70+</b><span>sites per week supported at peak delivery</span></div>
+          <div class="hl"><b>50%</b><span>of planned schedule to close a project</span></div>
+          <div class="hl"><b>3×</b><span>Ericsson AllStars awards in 2026</span></div>
+        </div>
+
         <ul>
-          <li><strong>Mentor and certify ASP field teams</strong> on RAN installation, integration, and commissioning quality — daily on-site and remote support for rollout teams across the Gulf, the Levant, and Africa, including Saudi Arabia, UAE, Jordan, Palestine, Lebanon, Djibouti, South Africa, Angola, and Zambia.</li>
-          <li><strong>Design and deliver RAN technical training</strong> — more than 100 field engineers trained across multiple countries and operators, covering hardware installation, commissioning, MoShell / LMT / Zero Touch integration, and troubleshooting, with the training material written in-house.</li>
-          <li><strong>Lead multi-team 4G/5G rollouts</strong> — new sites, swaps, and expansions — from installation through integration, commissioning, and acceptance, with full safety and quality compliance; including five years coordinating delivery on Ericsson's Saudi Arabia program.</li>
-          <li><strong>Provide live remote troubleshooting</strong> and train operator and partner teams on rollout-support tools, working between field teams, customers, and Ericsson stakeholders.</li>
-          <li><strong>Build internal automation tools</strong> — MOP generator, RBS site script generator, ASP productivity dashboard, and field reference matrices — cutting manual work for regional teams.</li>
+          <li><strong>Mentor and certify ASP field teams</strong> on RAN installation, integration, and commissioning quality — daily on-site and remote support across the Gulf, the Levant, and Africa, from Saudi Arabia to South Africa.</li>
+          <li><strong>Design and deliver RAN technical training</strong> for operator, partner, and subcontractor engineers — hardware, commissioning, MoShell / LMT / Zero Touch integration, alarms, and troubleshooting — with all material written in-house.</li>
+          <li><strong>Lead multi-team 4G/5G rollouts</strong> — new sites, swaps, and expansions, with up to 14 field teams at once — from installation through integration, commissioning, and acceptance (PAT).</li>
+          <li><strong>Own quality and acceptance:</strong> installation photo QA, snag lists, and PAT documentation, cutting rework and customer complaints; raised first-time-right readiness by introducing new tools to field teams.</li>
+          <li><strong>Investigate and fix systemic issues</strong> — including country-wide root-cause analysis on high equipment fault rates, praised by the account's service delivery manager.</li>
+          <li><strong>Transmission:</strong> led the first successful E-band + traditional microwave link trial for an operator, helping win a major contract.</li>
+          <li><strong>Build field automation</strong> — MOP generator, RBS integration-script generator, ASP productivity dashboard — reducing integration time and human error.</li>
         </ul>
+        <div class="assign"><strong>Assignment, 2019 – 2024:</strong> five years as Project Coordinator on Ericsson's Saudi Arabia program — coordinating field teams, partners, and delivery reporting.</div>
         <div class="tags">
           <span class="tag">LTE / 5G RAN</span><span class="tag">ASP Management</span><span class="tag">Training Design</span>
-          <span class="tag">Transmission / MW</span><span class="tag">Stakeholder Management</span><span class="tag">Automation</span>
+          <span class="tag">Transmission / MW</span><span class="tag">Quality &amp; PAT</span><span class="tag">Automation</span>
         </div>
       </article>
 
@@ -594,408 +627,21 @@
         <ul>
           <li><strong>Supervised telecom site installation</strong> and coordinated field teams and subcontractors through build, installation, and handover.</li>
           <li>Owned day-to-day <strong>site quality and HSE compliance</strong>, team scheduling, and progress reporting to project management.</li>
-          <li>Built the hands-on field foundation — equipment, sites, and crews — that later shaped my training and certification work at Ericsson.</li>
         </ul>
-        <div class="tags">
-          <span class="tag">Site Supervision</span><span class="tag">Team Coordination</span><span class="tag">HSE</span><span class="tag">Reporting</span>
-        </div>
+        <div class="tags"><span class="tag">Site Supervision</span><span class="tag">Team Coordination</span><span class="tag">HSE</span><span class="tag">Reporting</span></div>
       </article>
-    </div>
-  </div>
-</section>
 
-<!-- ================= SKILLS ================= -->
-<section id="skills">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">03 — Core Competencies</span>
-      <h2>Skills across network delivery, cloud, and enablement</h2>
-    </div>
-    <div class="comp-grid">
-      <div class="comp-card">
-        <h3>RAN &amp; Telecom Networks</h3>
-        <div class="tags">
-          <span class="tag">2G/3G/4G/5G RAN</span><span class="tag">Ericsson Baseband</span>
-          <span class="tag">Integration &amp; Commissioning</span><span class="tag">Transmission / MW</span>
-          <span class="tag">MoShell / LMT / ZT</span><span class="tag">Huawei</span><span class="tag">Nokia</span><span class="tag">6G R&amp;D Testing</span>
+      <article class="job">
+        <div class="job-head">
+          <h3>Field Engineer</h3>
+          <span class="dates">2014 — 2016</span>
         </div>
-      </div>
-      <div class="comp-card highlight">
-        <h3>Cloud &amp; DevOps</h3>
-        <span class="note">Google Cloud ACE · KCNA · NTI DevOps labs</span>
-        <div class="tags">
-          <span class="tag">Google Cloud Platform</span><span class="tag">Kubernetes</span><span class="tag">Docker</span>
-          <span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Jenkins</span>
-          <span class="tag">GitHub Actions</span><span class="tag">OpenStack</span>
-        </div>
-      </div>
-      <div class="comp-card">
-        <h3>Project &amp; Program Management</h3>
-        <div class="tags">
-          <span class="tag">PMP® Methodology</span><span class="tag">Multi-country Delivery</span>
-          <span class="tag">Subcontractor / ASP Coordination</span><span class="tag">Stakeholder Comms</span>
-          <span class="tag">HSE Compliance</span><span class="tag">Risk &amp; Reporting</span>
-        </div>
-      </div>
-      <div class="comp-card">
-        <h3>Training &amp; Enablement</h3>
-        <div class="tags">
-          <span class="tag">Curriculum Design</span><span class="tag">Technical Training Delivery</span>
-          <span class="tag">Remote Facilitation</span><span class="tag">Bilingual (AR/EN)</span>
-          <span class="tag">Trainee Assessment</span><span class="tag">Field Mentoring</span>
-        </div>
-      </div>
-      <div class="comp-card">
-        <h3>Build &amp; Automate</h3>
-        <div class="tags">
-          <span class="tag">JavaScript / HTML</span><span class="tag">React</span><span class="tag">React Native (Expo)</span>
-          <span class="tag">Flutter</span><span class="tag">Supabase</span><span class="tag">Firebase</span><span class="tag">Python</span>
-          <span class="tag">REST APIs</span><span class="tag">Git &amp; GitHub</span><span class="tag">Linux</span>
-          <span class="tag">Excel (Advanced)</span><span class="tag">Power BI</span>
-        </div>
-      </div>
-      <div class="comp-card">
-        <h3>Documentation &amp; Quality</h3>
-        <div class="tags">
-          <span class="tag">MOP Authoring</span><span class="tag">PAT / Acceptance</span>
-          <span class="tag">FTR / FTP Process</span><span class="tag">Site Photo QA</span>
-          <span class="tag">Drone-assisted Survey</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= APPS ================= -->
-<section id="apps" class="alt">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">04 — Mobile Apps</span>
-      <h2>Apps I design, build, and publish</h2>
-      <p>Independent products for Android — each one taken from idea and product spec through build, backend, store listing, privacy policy, and release. Five apps so far, built on React Native, Flutter, Supabase, Firebase, and Google Cloud.</p>
-    </div>
-
-    <div class="app-grid">
-      <article class="app">
-        <div class="app-head">
-          <div class="app-icon i-cv" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 14l2 2 4-4"/></svg></div>
-          <div>
-            <h3>CV Match</h3>
-            <span class="app-sub">Resume &amp; cover letter builder · Android</span>
-          </div>
-          <span class="badge live">Google Play · v1.3</span>
-        </div>
-        <p>Tailors a CV and cover letter to a specific job. Enter the target role, upload a CV or follow a guided template, and get documents written for that posting.</p>
+        <div class="org">Tawasol Telecom <span>· Telecom field services</span></div>
         <ul>
-          <li>Job-match score and ATS check — with or without a target job</li>
-          <li>Word and PDF export with selectable templates</li>
-          <li>CVs in Arabic, English, and French</li>
-          <li>Job-application reminders, share a job post straight into the app, cover-letter tones, CV length check, and backup</li>
-          <li>In-app update notices; release builds produced by a GitHub Actions pipeline</li>
+          <li><strong>Hands-on field engineering</strong> on telecom site installation and commissioning — the start of my RAN career.</li>
         </ul>
-        <div class="tags"><span class="tag">React Native (Expo)</span><span class="tag">DOCX / PDF export</span><span class="tag">GitHub Actions</span></div>
-        <div class="links"><a href="cv-match/privacy.html">Privacy policy →</a></div>
+        <div class="tags"><span class="tag">Installation</span><span class="tag">Commissioning</span><span class="tag">Field Work</span></div>
       </article>
-
-      <article class="app">
-        <div class="app-head">
-          <div class="app-icon i-car" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></div>
-          <div>
-            <h3>Qetaatak <span lang="ar" dir="rtl" class="ar">قطعتك</span></h3>
-            <span class="app-sub">Multi-category marketplace · Android</span>
-          </div>
-          <span class="badge proto">Ready for Google Play</span>
-        </div>
-        <p>Started as a car spare-parts marketplace and grew into a multi-category one — cars and parts, phones, appliances, furniture, beauty, real estate, and more. Users post their own listings, and search also compares prices from other online stores.</p>
-        <ul>
-          <li>Open browsing; sign-in required only to contact a seller</li>
-          <li>In-app chat, plus phone and WhatsApp contact</li>
-          <li>"Notify me" alerts when a wanted part is posted</li>
-          <li>Price comparison across external stores — sort by cheapest or most trusted</li>
-          <li>Featured listings as a revenue model; fully bilingual Arabic / English</li>
-        </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">Supabase</span><span class="tag">Search aggregation</span><span class="tag">Transactional email</span><span class="tag">AR / EN</span></div>
-        <div class="links"><a href="qetaatak/privacy.html">Privacy policy →</a></div>
-      </article>
-
-      <article class="app">
-        <div class="app-head">
-          <div class="app-icon i-pdf" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6M9.5 14.5L12 17l2.5-2.5"/></svg></div>
-          <div>
-            <h3>PDF Toolkit</h3>
-            <span class="app-sub">Offline PDF tools · Android, iOS planned</span>
-          </div>
-          <span class="badge internal">In development</span>
-        </div>
-        <p>Everyday PDF tools that run entirely on the phone — no uploads and no account, so documents never leave the device.</p>
-        <ul>
-          <li>PDF reader</li>
-          <li>Convert PDF to images, text, or ZIP</li>
-          <li>Offline file summaries and a dashboard for Excel, PDF, and Word files</li>
-          <li>Offline-first: every tool works without a connection, and the app can be set as the default PDF viewer</li>
-        </ul>
-        <div class="tags"><span class="tag">React Native (Expo)</span><span class="tag">Offline-first</span><span class="tag">GitHub Actions</span></div>
-        <div class="links"><a href="https://nourgad.github.io/pdf-toolkit-privacy/" target="_blank" rel="noopener">Privacy policy →</a></div>
-      </article>
-
-      <article class="app">
-        <div class="app-head">
-          <div class="app-icon i-diet" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 7c-2-2.5-7-2-7 3 0 4.5 4 9 7 9s7-4.5 7-9c0-5-5-5.5-7-3z"/><path d="M12 7c0-2 1-3.5 3-4"/></svg></div>
-          <div>
-            <h3>Sahtein <span lang="ar" dir="rtl" class="ar">صحتين</span></h3>
-            <span class="app-sub">Calorie &amp; diet tracker · Android</span>
-          </div>
-          <span class="badge proto">Google Play Console</span>
-        </div>
-        <p>A calorie and meal tracker built around the complaints people have with existing diet apps: simple logging, honest targets, and reminders that fit the day.</p>
-        <ul>
-          <li>Calorie and macro targets from current weight and goal</li>
-          <li>Meal reminders at times the user sets</li>
-          <li>Daily and weekly history with a gamified interface</li>
-          <li>Gym and home exercise library organised by muscle</li>
-          <li>v0.2: AI meal logging on a Google Cloud backend, with per-user daily limits; Arabic and English</li>
-        </ul>
-        <div class="tags"><span class="tag">Android</span><span class="tag">Google Cloud</span><span class="tag">AI logging</span><span class="tag">AR / EN</span></div>
-        <div class="links"><a href="sahtein/privacy.html">Privacy policy →</a></div>
-      </article>
-      <article class="app app-wide">
-        <div class="app-head">
-          <div class="app-icon i-pharm" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></div>
-          <div>
-            <h3>Pharmacy Ordering App</h3>
-            <span class="app-sub">Built for a local pharmacy in Cairo · Android + web</span>
-          </div>
-          <span class="badge live">Pilot · APK &amp; web</span>
-        </div>
-        <p>A complete ordering system for a neighbourhood pharmacy with delivery: customers order from their phone or the web, and the pharmacist manages stock, orders, and customers from an admin app.</p>
-        <div class="app-cols">
-          <ul>
-            <li>Separate customer and admin logins</li>
-            <li>One-tap reorder of past orders; optional prescription photo</li>
-            <li>Order status tracking and order chat with the pharmacy</li>
-            <li>Medicine reminders with daily dose times and "taken" check-offs</li>
-          </ul>
-          <ul>
-            <li>Admin imports products and prices from Excel, with stock and discounts</li>
-            <li>Push notifications to the admin for every new order</li>
-            <li>Requests for unavailable items, with price and availability replies</li>
-            <li>Customer list, direct messages, and broadcast offers</li>
-          </ul>
-        </div>
-        <div class="tags"><span class="tag">Supabase</span><span class="tag">Firebase Cloud Messaging</span><span class="tag">Excel import</span><span class="tag">AR / EN</span></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= BUILT TOOLS ================= -->
-<section id="tools">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">05 — Engineering &amp; Automation</span>
-      <h2>Tools I've built for field operations</h2>
-      <p>Where telecom meets software: small, focused tools that remove manual steps from rollout, documentation, and partner management.</p>
-    </div>
-
-    <div class="tool-grid">
-      <article class="tool feature">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h5"/></svg></div>
-          <span class="badge live">Live · GitHub Pages</span>
-        </div>
-        <h3>MOP Generator</h3>
-        <p>Web app that turns site and equipment data into a complete installation Method of Procedure (Excel/PDF). Separate <strong>RAN</strong> and <strong>TRM (microwave link)</strong> modes; country-agnostic templates built from real Lebanon, Libya, and Madagascar MOPs.</p>
-        <div class="impact">Replaces hours of manual MOP drafting per site; proposed for internal hosting on Ericsson's E2C platform.</div>
-        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Excel/PDF export</span><span class="tag">GitHub Actions</span></div>
-        <div class="links"><a href="https://github.com/nourGAD/MOP-generator" target="_blank" rel="noopener">View repository →</a></div>
-      </article>
-
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></div>
-          <span class="badge live">In field use</span>
-        </div>
-        <h3>RBS Site Script Generator</h3>
-        <p>Guided, step-by-step tool that turns site data — nodes, interfaces, VLANs, and IPs — into validated Ericsson SiteBasic and SiteEquipment auto-integration XML, plus the RBS summary file for manual integration.</p>
-        <div class="impact">&ldquo;Integration time was reduced significantly, and human errors are avoided&hellip; let&rsquo;s use it for all remaining sites.&rdquo; — Customer Project Manager</div>
-        <div class="tags"><span class="tag">JavaScript</span><span class="tag">XML generation</span><span class="tag">Validation</span></div>
-      </article>
-
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6M9 12h4"/></svg></div>
-          <span class="badge live">Live · GitHub Pages</span>
-        </div>
-        <h3>Field Fix Book</h3>
-        <p>Shared logbook where field teams record site problems and how they fixed them, and others add their own steps — so the same mistake isn't repeated on the next site. No login needed to contribute.</p>
-        <div class="tags"><span class="tag">GitHub Pages</span><span class="tag">Google Apps Script</span><span class="tag">Knowledge sharing</span></div>
-        <div class="links"><a href="https://github.com/nourGAD/Field-fix-book" target="_blank" rel="noopener">View repository →</a></div>
-      </article>
-
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
-          <span class="badge internal">Internal</span>
-        </div>
-        <h3>ASP Productivity Dashboard</h3>
-        <p>Interactive dashboard tracking productivity per ASP across MMEA — planned capacity versus active teams — combining EHS data with final SLA results.</p>
-        <div class="impact">Gives regional management a single view of partner performance instead of scattered spreadsheets.</div>
-        <div class="tags"><span class="tag">HTML/JS</span><span class="tag">Data Viz</span><span class="tag">KPI Design</span></div>
-      </article>
-
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M8 5l1.5-2h5L16 5"/></svg></div>
-          <span class="badge proto">Prototype</span>
-        </div>
-        <h3>AI Site Photo QA</h3>
-        <p>React application that uses the Gemini API to review site installation photos against quality checklists, flagging likely issues before acceptance.</p>
-        <div class="impact">Aims to shorten photo-review loops between field teams and quality reviewers.</div>
-        <div class="tags"><span class="tag">React</span><span class="tag">Gemini API</span><span class="tag">Computer Vision</span></div>
-      </article>
-
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 17.5h7M17.5 14v7"/></svg></div>
-          <span class="badge proto">Prototype</span>
-        </div>
-        <h3>FieldOps Platform</h3>
-        <p>Concept and prototype of a web-based field operations platform with a MOP planning module — pitched to management as a path to one system for planning, tracking, and documenting site work.</p>
-        <div class="tags"><span class="tag">Product Design</span><span class="tag">Web App</span><span class="tag">Ops Workflow</span></div>
-      </article>
-
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7h8M8 12h8M8 17h4"/><path d="M4 4h16v16H4z"/></svg></div>
-          <span class="badge internal">Internal</span>
-        </div>
-        <h3>Business System Integrations</h3>
-        <p>API-driven automation for training and commercial workflows: user provisioning and manager linking through the Docebo LMS API, and quotation and billing flows built on Salesforce, Zuora, and Stripe.</p>
-        <div class="tags"><span class="tag">REST APIs</span><span class="tag">Docebo</span><span class="tag">Salesforce</span><span class="tag">Zuora / Stripe</span></div>
-      </article>
-
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg></div>
-          <span class="badge live">Open source</span>
-        </div>
-        <h3>Portfolio-as-Code</h3>
-        <p>This site, run like production: containerised with hardened NGINX, Kubernetes manifests with probes and security context, Terraform for Google Cloud Run, and a GitHub Actions pipeline that lints, link-checks, builds, and scans the image.</p>
-        <div class="tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Terraform</span><span class="tag">GitHub Actions</span><span class="tag">Trivy</span></div>
-        <div class="links"><a href="https://github.com/nourGAD/portfolio" target="_blank" rel="noopener">View repository →</a></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= DELIVERY ================= -->
-<section id="projects">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">06 — What I Deliver</span>
-      <h2>Day-to-day delivery across the Middle East &amp; Africa</h2>
-      <p>The same core work, repeated across many markets and operators — not one-off projects.</p>
-    </div>
-    <div class="proj-grid">
-
-      <div class="proj-card feature">
-        <span class="eyebrow">Gulf · Levant · Africa</span>
-        <h3>4G / 5G Rollout &amp; Deployment</h3>
-        <p>New-site builds, swaps, and expansions run with multiple field teams at once — from installation through integration, commissioning, and handover, to safety and quality standards.</p>
-        <div class="tags"><span class="tag">5G RAN</span><span class="tag">Multi-team Leadership</span><span class="tag">Commissioning</span></div>
-      </div>
-
-      <div class="proj-card feature">
-        <span class="eyebrow">100+ engineers · multiple countries</span>
-        <h3>Technical Training &amp; Certification</h3>
-        <p>Structured RAN programs for operator, partner, and subcontractor engineers — hardware, commissioning, integration, alarms, and troubleshooting — followed by assessment and certification of field teams.</p>
-        <div class="tags"><span class="tag">Curriculum Design</span><span class="tag">On-site &amp; Remote</span><span class="tag">Assessment</span></div>
-      </div>
-
-      <div class="proj-card">
-        <span class="eyebrow">Daily · all markets</span>
-        <h3>Remote Support &amp; Troubleshooting</h3>
-        <p>Live support for field teams in every market, from the Gulf to South Africa — resolving integration and commissioning issues, tool and upload errors, and keeping rollouts moving.</p>
-        <div class="tags"><span class="tag">Troubleshooting</span><span class="tag">Rollout Tools</span><span class="tag">Stakeholder Comms</span></div>
-      </div>
-
-      <div class="proj-card">
-        <span class="eyebrow">Quality</span>
-        <h3>Quality, QA &amp; Acceptance</h3>
-        <p>Installation photo QA, snag lists, and acceptance (PAT) documentation — closing issues fast to cut rework and customer complaints.</p>
-        <div class="tags"><span class="tag">PAT</span><span class="tag">Photo QA</span><span class="tag">Snag Management</span></div>
-      </div>
-
-      <div class="proj-card">
-        <span class="eyebrow">Partners</span>
-        <h3>ASP &amp; Partner Management</h3>
-        <p>Coordinating partner companies and their implementation teams — capacity planning, productivity tracking, HSE certification, and drone-assisted site surveys.</p>
-        <div class="tags"><span class="tag">ASP Management</span><span class="tag">Productivity KPIs</span><span class="tag">HSE</span></div>
-      </div>
-
-      <div class="proj-card">
-        <span class="eyebrow">Transmission</span>
-        <h3>Microwave &amp; E-band Links</h3>
-        <p>Microwave transmission installation and trials, including a first successful E-band plus traditional-link trial that helped win a major contract.</p>
-        <div class="tags"><span class="tag">Microwave</span><span class="tag">E-band</span><span class="tag">Trials</span></div>
-      </div>
-
-      <div class="proj-card">
-        <span class="eyebrow">Investigation</span>
-        <h3>Site Audits &amp; Root-Cause Analysis</h3>
-        <p>Country-wide investigations of RAN infrastructure issues, with platform-specific findings and corrective-action plans.</p>
-        <div class="tags"><span class="tag">Site Audit</span><span class="tag">Root Cause</span><span class="tag">Reporting</span></div>
-      </div>
-
-      <div class="proj-card">
-        <span class="eyebrow">Cloud</span>
-        <h3>Cloud Infrastructure for Telecom</h3>
-        <p>Prepared OpenStack VM environments for packet core systems, applying cloud-native and automation practices.</p>
-        <div class="tags"><span class="tag">OpenStack</span><span class="tag">Packet Core</span><span class="tag">Automation</span></div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ================= ACHIEVEMENTS ================= -->
-<section class="ach-band" id="achievements">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">07 — Key Achievements</span>
-      <h2>Milestones across delivery and training</h2>
-    </div>
-    <div class="ach-grid">
-      <div class="ach-card">
-        <span class="ic">TRAINING</span>
-        <h4>100+ Engineers Trained</h4>
-        <p>Field engineers trained and certified across multiple countries, on-site and remote.</p>
-      </div>
-      <div class="ach-card">
-        <span class="ic">TRANSMISSION</span>
-        <h4>First E-band Trial Won a Contract</h4>
-        <p>Led the first successful E-band + traditional-link transmission trial, helping land a major contract.</p>
-      </div>
-      <div class="ach-card">
-        <span class="ic">DELIVERY</span>
-        <h4>Delivered in Half the Time</h4>
-        <p>Closed a project in 50% of its allocated schedule through tight planning and team coordination.</p>
-      </div>
-      <div class="ach-card">
-        <span class="ic">GROWTH</span>
-        <h4>Scope Extended</h4>
-        <p>Field service operations extended into new RAN and transmission areas on the strength of delivery.</p>
-      </div>
-      <div class="ach-card">
-        <span class="ic">QUALITY</span>
-        <h4>Fewer Customer Complaints</h4>
-        <p>Cut complaints by resolving acceptance (PAT) issues quickly and tightening installation quality.</p>
-      </div>
-      <div class="ach-card">
-        <span class="ic">READINESS</span>
-        <h4>Faster Team Readiness</h4>
-        <p>Raised first-time-right installation readiness by introducing new tools to field teams.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -1004,7 +650,7 @@
 <section id="recognition">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">08 — Recognition</span>
+      <span class="eyebrow">03 — Recognition</span>
       <h2>What managers and colleagues say</h2>
       <p>Feedback from line managers, customer project managers, and delivery engineers I've worked with across Ericsson.</p>
     </div>
@@ -1072,111 +718,230 @@
   </div>
 </section>
 
-<!-- ================= LEARNING & CERTIFICATIONS ================= -->
-<section id="learning">
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="alt">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">09 — Learning &amp; Certifications</span>
-      <h2>Always learning — from the field to the cloud</h2>
-      <p>A deliberate path from radio networks into cloud and software: structured programs, certifications, and building real products to make the knowledge stick.</p>
+      <span class="eyebrow">04 — Skills</span>
+      <h2>What I bring</h2>
     </div>
-
-    <div class="path">
-      <div class="path-col done">
-        <div class="path-head"><span class="path-dot"></span>Completed</div>
-        <div class="path-item">
-          <h4>NTI Egypt — DevOps Program</h4>
-          <p>Hands-on labs across the DevOps toolchain: containers, CI/CD, and infrastructure as code.</p>
-        </div>
-        <div class="path-item">
-          <h4>Google Cloud PCA Cohort</h4>
-          <p>Ericsson-sponsored cohort — ranked #8 in the Silver League.</p>
-        </div>
-        <div class="path-item">
-          <h4>Google Cloud Associate Cloud Engineer</h4>
-          <p>Certified in deploying, operating, and securing workloads on GCP.</p>
-        </div>
-        <div class="path-item">
-          <h4>KCNA — Kubernetes &amp; Cloud Native</h4>
-          <p>CNCF certification, passed September 2026.</p>
+    <div class="comp-grid">
+      <div class="comp-card">
+        <h3>RAN &amp; Telecom</h3>
+        <div class="tags">
+          <span class="tag">2G/3G/4G/5G RAN</span><span class="tag">Ericsson Baseband</span><span class="tag">Integration &amp; Commissioning</span>
+          <span class="tag">MoShell / LMT / Zero Touch</span><span class="tag">Transmission / MW / E-band</span><span class="tag">Huawei</span><span class="tag">Nokia</span>
         </div>
       </div>
-
-      <div class="path-col now">
-        <div class="path-head"><span class="path-dot"></span>Now</div>
-        <div class="path-item">
-          <h4>Ericsson Cloud Training Curriculum</h4>
-          <p>Ericsson's internal cloud track, starting with Cloud Native Concepts.</p>
-        </div>
-        <div class="path-item">
-          <h4>Computer Architecture</h4>
-          <p>University coursework on how processors, memory, and systems work underneath the software.</p>
-        </div>
-        <div class="path-item">
-          <h4>Python Programming</h4>
-          <p>Academic Python course — objects, graphics, and core programming fundamentals.</p>
-        </div>
-        <div class="path-item">
-          <h4>Learning by Building</h4>
-          <p>Shipping five apps end to end — React Native, Flutter, Supabase, Firebase, Google Cloud, and GitHub Actions release pipelines.</p>
+      <div class="comp-card">
+        <h3>Delivery &amp; Project Management</h3>
+        <div class="tags">
+          <span class="tag">PMP®</span><span class="tag">Multi-country Rollouts</span><span class="tag">ASP / Subcontractor Management</span>
+          <span class="tag">PAT &amp; Acceptance</span><span class="tag">HSE</span><span class="tag">Stakeholder &amp; Escalation Management</span>
         </div>
       </div>
-
-      <div class="path-col next">
-        <div class="path-head"><span class="path-dot"></span>Next</div>
-        <div class="path-item">
-          <h4>AWS Solutions Architect – Associate</h4>
-          <p>Multi-cloud architecture on AWS.</p>
+      <div class="comp-card">
+        <h3>Training &amp; Enablement</h3>
+        <div class="tags">
+          <span class="tag">Curriculum Design</span><span class="tag">On-site &amp; Remote Delivery</span><span class="tag">Assessment &amp; Certification</span>
+          <span class="tag">Bilingual AR / EN</span><span class="tag">Field Mentoring</span>
         </div>
-        <div class="path-item">
-          <h4>Microsoft Azure Fundamentals (AZ-900)</h4>
-          <p>Core Azure services and governance.</p>
+      </div>
+      <div class="comp-card">
+        <h3>Quality &amp; Documentation</h3>
+        <div class="tags">
+          <span class="tag">MOP Authoring</span><span class="tag">Photo QA &amp; Snag Lists</span><span class="tag">Root-Cause Analysis</span><span class="tag">FTR / FTP</span><span class="tag">Drone Site Surveys</span>
         </div>
-        <div class="path-item">
-          <h4>Certified Kubernetes Administrator (CKA)</h4>
-          <p>The step after KCNA — cluster operations and troubleshooting.</p>
+      </div>
+      <div class="comp-card">
+        <h3>Build &amp; Automate</h3>
+        <div class="tags">
+          <span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">Python</span><span class="tag">Excel (Advanced)</span><span class="tag">Power BI</span><span class="tag">Git &amp; GitHub</span>
         </div>
-        <div class="path-item">
-          <h4>Linux Foundation SysAdmin (LFCS)</h4>
-          <p>Advanced Linux system administration.</p>
-        </div>
+      </div>
+      <div class="comp-card highlight">
+        <h3>Cloud &amp; DevOps</h3>
+        <span class="note">Google Cloud ACE · KCNA</span>
+        <div class="tags"><span class="tag"><a href="devops.html" style="text-decoration:none;color:inherit">See the Cloud &amp; DevOps page →</a></span></div>
       </div>
     </div>
+  </div>
+</section>
 
-    <h3 class="sub-head" id="certs">Credentials earned</h3>
-    <div class="cert-cols">
-      <div class="cert-list">
-        <div class="cert-row">
-          <div><h4>Project Management Professional (PMP®)</h4><p>PMI — project, program, and stakeholder management.</p></div>
-          <span class="status done">Certified</span>
+<!-- ================= TOOLS ================= -->
+<section id="tools">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">05 — Field Automation</span>
+      <h2>Tools I've built for field operations</h2>
+      <p>Small, focused tools that remove manual steps from rollout, integration, documentation, and partner management.</p>
+    </div>
+    <div class="tool-grid">
+      <article class="tool feature">
+        <div class="tool-top">
+          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h5"/></svg></div>
+          <span class="badge live">Live · GitHub Pages</span>
         </div>
-        <div class="cert-row">
-          <div><h4>Google Cloud Associate Cloud Engineer</h4><p>Deploying, operating, and securing workloads on GCP.</p></div>
-          <span class="status done">Certified</span>
+        <h3>MOP Generator</h3>
+        <p>Web app that turns site and equipment data into a complete installation Method of Procedure (Excel/PDF). Separate <strong>RAN</strong> and <strong>TRM (microwave link)</strong> modes; country-agnostic templates built from real Lebanon, Libya, and Madagascar MOPs.</p>
+        <div class="impact">Replaces hours of manual MOP drafting per site; proposed for internal hosting on Ericsson's E2C platform.</div>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Excel/PDF export</span><span class="tag">GitHub Actions</span></div>
+        <div class="links"><a href="https://github.com/nourGAD/MOP-generator" target="_blank" rel="noopener">View repository →</a></div>
+      </article>
+      <article class="tool">
+        <div class="tool-top">
+          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></div>
+          <span class="badge live">In field use</span>
         </div>
-        <div class="cert-row">
-          <div><h4>Kubernetes &amp; Cloud Native Associate (KCNA)</h4><p>CNCF / Linux Foundation — passed Sept 2026.</p></div>
-          <span class="status done">Certified</span>
+        <h3>RBS Site Script Generator</h3>
+        <p>Guided, step-by-step tool that turns site data — nodes, interfaces, VLANs, and IPs — into validated Ericsson SiteBasic and SiteEquipment auto-integration XML, plus the RBS summary file for manual integration.</p>
+        <div class="impact">&ldquo;Integration time was reduced significantly, and human errors are avoided&hellip; let&rsquo;s use it for all remaining sites.&rdquo; — Customer Project Manager</div>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">XML generation</span><span class="tag">Validation</span></div>
+      </article>
+      <article class="tool">
+        <div class="tool-top">
+          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6M9 12h4"/></svg></div>
+          <span class="badge live">Live · GitHub Pages</span>
         </div>
-        <div class="cert-row">
-          <div><h4>Google Cloud PCA Cohort</h4><p>Ranked #8, Silver League — sponsored by Ericsson.</p></div>
-          <span class="status done">Completed</span>
+        <h3>Field Fix Book</h3>
+        <p>Shared logbook where field teams record site problems and how they fixed them, and others add their own steps — so the same mistake isn't repeated on the next site. No login needed to contribute.</p>
+        <div class="tags"><span class="tag">GitHub Pages</span><span class="tag">Google Apps Script</span><span class="tag">Knowledge sharing</span></div>
+        <div class="links"><a href="https://github.com/nourGAD/Field-fix-book" target="_blank" rel="noopener">View repository →</a></div>
+      </article>
+      <article class="tool">
+        <div class="tool-top">
+          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+          <span class="badge internal">Internal</span>
         </div>
+        <h3>ASP Productivity Dashboard</h3>
+        <p>Interactive dashboard tracking productivity per ASP across MMEA — planned capacity versus active teams — combining EHS data with final SLA results.</p>
+        <div class="impact">Gives regional management a single view of partner performance instead of scattered spreadsheets.</div>
+        <div class="tags"><span class="tag">HTML/JS</span><span class="tag">Data Viz</span><span class="tag">KPI Design</span></div>
+      </article>
+      <article class="tool">
+        <div class="tool-top">
+          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M8 5l1.5-2h5L16 5"/></svg></div>
+          <span class="badge proto">Prototype</span>
+        </div>
+        <h3>AI Site Photo QA</h3>
+        <p>React application that uses the Gemini API to review site installation photos against quality checklists, flagging likely issues before acceptance.</p>
+        <div class="impact">Aims to shorten photo-review loops between field teams and quality reviewers.</div>
+        <div class="tags"><span class="tag">React</span><span class="tag">Gemini API</span><span class="tag">Computer Vision</span></div>
+      </article>
+      <article class="tool">
+        <div class="tool-top">
+          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 17.5h7M17.5 14v7"/></svg></div>
+          <span class="badge proto">Prototype</span>
+        </div>
+        <h3>FieldOps Platform</h3>
+        <p>Concept and prototype of a web-based field operations platform with a MOP planning module — pitched to management as a path to one system for planning, tracking, and documenting site work.</p>
+        <div class="tags"><span class="tag">Product Design</span><span class="tag">Web App</span><span class="tag">Ops Workflow</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APPS ================= -->
+<section id="apps" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">06 — Side Projects</span>
+      <h2>Android apps I build and publish</h2>
+      <p>Independent products, taken from idea through build, backend, store listing, and release.</p>
+    </div>
+    <div class="app-grid">
+      <article class="app">
+        <div class="app-head">
+          <div class="app-icon i-cv" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 14l2 2 4-4"/></svg></div>
+          <div>
+            <h3>CV Match</h3>
+            <span class="app-sub">Resume &amp; cover letter builder · Android</span>
+          </div>
+          <span class="badge live">Google Play · v1.3</span>
+        </div>
+        <p>Tailors a CV and cover letter to a specific job. Enter the target role, upload a CV or follow a guided template, and get documents written for that posting.</p>
+        <ul>
+          <li>Job-match score and ATS check — with or without a target job</li>
+          <li>Word and PDF export with selectable templates</li>
+          <li>CVs in Arabic, English, and French</li>
+          <li>Job-application reminders, share a job post straight into the app, cover-letter tones, CV length check, and backup</li>
+          <li>In-app update notices; release builds produced by a GitHub Actions pipeline</li>
+        </ul>
+        <div class="tags"><span class="tag">React Native (Expo)</span><span class="tag">DOCX / PDF export</span><span class="tag">GitHub Actions</span></div>
+        <div class="links"><a href="cv-match/privacy.html">Privacy policy →</a></div>
+      </article>
+      <article class="app">
+        <div class="app-head">
+          <div class="app-icon i-car" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></div>
+          <div>
+            <h3>Qetaatak <span lang="ar" dir="rtl" class="ar">قطعتك</span></h3>
+            <span class="app-sub">Multi-category marketplace · Android</span>
+          </div>
+          <span class="badge proto">Ready for Google Play</span>
+        </div>
+        <p>Started as a car spare-parts marketplace and grew into a multi-category one — cars and parts, phones, appliances, furniture, beauty, real estate, and more. Users post their own listings, and search also compares prices from other online stores.</p>
+        <ul>
+          <li>Open browsing; sign-in required only to contact a seller</li>
+          <li>In-app chat, plus phone and WhatsApp contact</li>
+          <li>"Notify me" alerts when a wanted part is posted</li>
+          <li>Price comparison across external stores — sort by cheapest or most trusted</li>
+          <li>Featured listings as a revenue model; fully bilingual Arabic / English</li>
+        </ul>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">Supabase</span><span class="tag">Search aggregation</span><span class="tag">Transactional email</span><span class="tag">AR / EN</span></div>
+        <div class="links"><a href="qetaatak/privacy.html">Privacy policy →</a></div>
+      </article>
+      <article class="app app-wide">
+        <div class="app-head">
+          <div class="app-icon i-pharm" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></div>
+          <div>
+            <h3>Pharmacy Ordering App</h3>
+            <span class="app-sub">Built for a local pharmacy in Cairo · Android + web</span>
+          </div>
+          <span class="badge live">Pilot · APK &amp; web</span>
+        </div>
+        <p>A complete ordering system for a neighbourhood pharmacy with delivery: customers order from their phone or the web, and the pharmacist manages stock, orders, and customers from an admin app.</p>
+        <div class="app-cols">
+          <ul>
+            <li>Separate customer and admin logins</li>
+            <li>One-tap reorder of past orders; optional prescription photo</li>
+            <li>Order status tracking and order chat with the pharmacy</li>
+            <li>Medicine reminders with daily dose times and "taken" check-offs</li>
+          </ul>
+          <ul>
+            <li>Admin imports products and prices from Excel, with stock and discounts</li>
+            <li>Push notifications to the admin for every new order</li>
+            <li>Requests for unavailable items, with price and availability replies</li>
+            <li>Customer list, direct messages, and broadcast offers</li>
+          </ul>
+        </div>
+        <div class="tags"><span class="tag">Supabase</span><span class="tag">Firebase Cloud Messaging</span><span class="tag">Excel import</span><span class="tag">AR / EN</span></div>
+      </article>
+    </div>
+    <div class="also"><strong>Also in progress:</strong> Sahtein — a bilingual calorie &amp; diet tracker (<a href="sahtein/privacy.html">privacy</a>) · PDF Toolkit — offline PDF tools that never upload your files (<a href="https://nourgad.github.io/pdf-toolkit-privacy/" target="_blank" rel="noopener">privacy</a>).</div>
+  </div>
+</section>
+
+<!-- ================= CREDENTIALS ================= -->
+<section id="credentials">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">07 — Credentials</span>
+      <h2>Certifications</h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-row"><div><h4>Project Management Professional (PMP®)</h4><p>PMI — project, program, and stakeholder management.</p></div><span class="status done">Certified</span></div>
+      <div class="cert-row"><div><h4>Ericsson Technical Certifications</h4><p>RAN installation, integration, and commissioning tracks.</p></div><span class="status done">Certified</span></div>
+      <div class="cert-row"><div><h4>HCNA — Routing &amp; Switching</h4><p>Huawei Certified Network Associate.</p></div><span class="status done">Certified</span></div>
+      <div class="cert-row"><div><h4>OSHA 60-Hour Safety</h4><p>Occupational safety for construction and industrial sites.</p></div><span class="status done">Certified</span></div>
+      <div class="cert-row"><div><h4>Google Cloud Associate Cloud Engineer</h4><p>Deploying and operating workloads on GCP.</p></div><span class="status done">Certified</span></div>
+      <div class="cert-row"><div><h4>Kubernetes &amp; Cloud Native Associate (KCNA)</h4><p>CNCF / Linux Foundation — 2026.</p></div><span class="status done">Certified</span></div>
+    </div>
+    <div class="devops-cta">
+      <div>
+        <h3>Cloud &amp; DevOps</h3>
+        <p>My cloud certifications, hands-on projects, and learning path have their own page.</p>
       </div>
-      <div class="cert-list">
-        <div class="cert-row">
-          <div><h4>HCNA — Routing &amp; Switching</h4><p>Huawei Certified Network Associate.</p></div>
-          <span class="status done">Certified</span>
-        </div>
-        <div class="cert-row">
-          <div><h4>OSHA 60-Hour Safety</h4><p>Occupational safety for construction and industrial sites.</p></div>
-          <span class="status done">Certified</span>
-        </div>
-        <div class="cert-row">
-          <div><h4>Ericsson Technical Certifications</h4><p>RAN installation, integration, and commissioning tracks.</p></div>
-          <span class="status done">Certified</span>
-        </div>
-      </div>
+      <a class="btn btn-primary" href="devops.html">Open Cloud &amp; DevOps page →</a>
     </div>
   </div>
 </section>
@@ -1187,16 +952,16 @@
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">10 — Contact</span>
+      <span class="eyebrow">08 — Contact</span>
       <h2>Let's talk</h2>
-      <p>Open to Senior RAN, Technical Project Management, and Cloud/DevOps roles across the Gulf, Africa, and remote.</p>
+      <p>Open to RAN delivery, implementation, and technical project management roles — in Egypt, the Gulf, or remote.</p>
     </div>
     <div class="contact-grid">
       <a class="contact-card" href="mailto:nour0gad@gmail.com">
         <span class="eyebrow">Email</span><div class="val">nour0gad@gmail.com</div>
       </a>
       <a class="contact-card" href="tel:+201040056434">
-        <span class="eyebrow">Phone</span><div class="val">+20 104 005 6434</div>
+        <span class="eyebrow">Phone</span><div class="val">+201040056434</div>
       </a>
       <a class="contact-card" href="https://linkedin.com/in/nour-gad" target="_blank" rel="noopener">
         <span class="eyebrow">LinkedIn</span><div class="val">linkedin.com/in/nour-gad</div>
@@ -1211,7 +976,7 @@
 <footer>
   <div class="wrap">
     <span>© <span id="yr">2026</span> Nour Gad · Cairo, Egypt</span>
-    <span>Built as code — <a href="https://github.com/nourGAD/portfolio" target="_blank" rel="noopener">view source</a></span>
+    <span><a href="devops.html">Cloud &amp; DevOps</a> · <a href="https://github.com/nourGAD/portfolio" target="_blank" rel="noopener">view source</a></span>
   </div>
 </footer>
 
