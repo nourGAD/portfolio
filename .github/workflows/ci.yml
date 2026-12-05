@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: HTML lint
-        run: npx --yes htmlhint@1 docs/index.html docs/devops_portfolio.html
+        run: npx --yes htmlhint@1 docs/*.html
 
       - name: Check links
         uses: lycheeverse/lychee-action@v2

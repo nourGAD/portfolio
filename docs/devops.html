@@ -3,16 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nour Gad — Cloud &amp; DevOps</title>
-<meta name="description" content="Nour Gad's Cloud & DevOps track: Google Cloud ACE, KCNA, hands-on CI/CD, containers, Kubernetes and Google Cloud projects alongside 10+ years in telecom.">
+<title>Nour Gad — Cloud, Software &amp; Automation</title>
+<meta name="description" content="Nour Gad's software side: Android apps, cloud and CI/CD projects, and case studies of telecom field-automation tools. Google Cloud ACE · KCNA.">
 <meta name="author" content="Nour Gad">
 <meta name="theme-color" content="#0A1128">
-<link rel="canonical" href="https://nourgad.github.io/portfolio/devops.html">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Nour Gad — Cloud &amp; DevOps">
-<meta property="og:description" content="Nour Gad's Cloud & DevOps track: Google Cloud ACE, KCNA, hands-on CI/CD, containers, Kubernetes and Google Cloud projects alongside 10+ years in telecom.">
+<link rel="canonical" href="https://nourgad.github.io/devops.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nour Gad — Cloud, Software &amp; Automation">
+<meta property="og:description" content="Nour Gad's software side: Android apps, cloud and CI/CD projects, and case studies of telecom field-automation tools. Google Cloud ACE · KCNA.">
 <meta property="og:url" content="https://nourgad.github.io/portfolio/devops.html">
-<meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A1128'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23F2A64B'%3ENG%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -348,7 +347,7 @@
   .awards span{font-size:0.88rem;color:var(--ink-soft);}
   .award-badge{flex:none;width:44px;height:44px;border-radius:50%;background:var(--amber);display:grid;place-items:center;}
   .award-badge svg{width:24px;height:24px;stroke:var(--navy-950);fill:none;stroke-width:1.8;stroke-linejoin:round;}
-  .rec-grid{columns:3 280px;column-gap:20px;}
+  .rec-grid{columns:2 340px;column-gap:20px;}
   .rec-card{break-inside:avoid;background:#fff;border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:6px;padding:20px 22px;margin:0 0 20px;}
   .rec-kind{display:block;font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber-ink);margin-bottom:10px;}
   .rec-card blockquote{color:var(--ink);font-size:0.93rem;line-height:1.6;}
@@ -387,6 +386,22 @@
   }
 
   /* ===== v3 additions ===== */
+  .targeting{margin:16px 0 0;font-size:0.92rem;color:#fff;border-left:3px solid var(--amber);padding:4px 0 4px 12px;max-width:540px;}
+  details.more{margin-top:4px;}
+  details.more summary{cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:0.9rem;color:var(--navy-900);border:1px solid var(--line);background:#fff;border-radius:3px;padding:10px 16px;margin-bottom:20px;list-style:none;}
+  details.more summary::-webkit-details-marker{display:none;}
+  details.more summary::after{content:"+";color:var(--amber-ink);font-size:1.1rem;line-height:1;}
+  details.more[open] summary::after{content:"−";}
+  .card-link{display:inline-block;margin-top:12px;font-size:0.82rem;font-weight:600;color:var(--navy-900);text-decoration:none;border-bottom:1px solid var(--amber);}
+  .cred-groups{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;}
+  @media(max-width:860px){.cred-groups{grid-template-columns:1fr;}}
+  .status.plan{background:var(--slate-100);color:var(--ink-soft);}
+  .tool .links a + a{margin-left:0;}
+
+  .id-row{display:flex;align-items:center;gap:18px;margin:14px 0 12px;}
+  .id-row h1{margin:0;}
+  .avatar{width:80px;height:80px;border-radius:50%;background:#fff;border:3px solid var(--amber);object-fit:cover;flex:none;}
+  @media(max-width:640px){.avatar{width:64px;height:64px;}}
   .highlights{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:6px 0 18px;}
   @media(max-width:760px){.highlights{grid-template-columns:repeat(2,1fr);}}
   .hl{background:var(--slate-50);padding:14px 16px;}
@@ -415,22 +430,45 @@
   .skill-box .note{font-size:0.8rem;color:var(--ink-soft);margin-bottom:12px;display:block;}
   .back{color:var(--slate-300);font-size:0.86rem;text-decoration:none;}
   .back:hover{color:var(--amber-soft);}
+
+  /* ===== v4 pages ===== */
+  .flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:14px 0 6px;}
+  .flow .step{flex:1 1 120px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:4px;padding:10px 12px;font-size:0.82rem;color:var(--ink);}
+  .flow .step b{display:block;font-family:'Space Grotesk',sans-serif;font-size:0.9rem;color:var(--navy-900);margin-bottom:2px;}
+  .flow .arr{align-self:center;color:var(--amber-ink);font-weight:700;}
+  @media(max-width:640px){.flow{flex-direction:column;}.flow .arr{transform:rotate(90deg);align-self:center;}}
+  .proj{background:var(--slate-50);border:1px solid var(--line);border-radius:6px;padding:24px;margin-bottom:20px;}
+  .proj h3{font-size:1.12rem;margin-bottom:6px;}
+  .proj p{color:var(--ink-soft);font-size:0.92rem;}
+  .proj .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;}
+  .proj .links{margin-top:12px;}
+  .proj .links a{font-size:0.84rem;font-weight:600;color:var(--navy-900);text-decoration:none;border-bottom:1px solid var(--amber);margin-right:14px;}
+  .lab{font-family:'IBM Plex Mono',monospace;font-size:0.66rem;letter-spacing:0.08em;text-transform:uppercase;padding:3px 8px;border-radius:2px;background:var(--slate-100);color:var(--ink-soft);margin-left:8px;vertical-align:middle;}
+  .case{max-width:860px;}
+  .case h2{font-size:1.25rem;margin:36px 0 10px;}
+  .case p,.case li{color:var(--ink-soft);font-size:0.97rem;}
+  .case ul{padding-left:20px;display:grid;gap:6px;}
+  .case .quote{border-left:3px solid var(--amber);background:#FFF7EC;padding:16px 20px;border-radius:0 6px 6px 0;margin:12px 0;color:var(--ink);font-family:'Space Grotesk',sans-serif;font-size:1.05rem;}
+  .case .quote span{display:block;font-family:'Inter',sans-serif;font-size:0.82rem;color:var(--ink-soft);margin-top:6px;}
+  .facts-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:20px 0;}
+  @media(max-width:640px){.facts-row{grid-template-columns:1fr;}}
+  .facts-row div{background:#fff;padding:14px 16px;font-size:0.86rem;color:var(--ink-soft);}
+  .facts-row b{display:block;font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber-ink);margin-bottom:4px;}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <nav aria-label="Primary">
   <div class="wrap">
     <a class="brand" href="./">Nour Gad<span>.</span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="navlinks">MENU</button>
     <ul class="navlinks" id="navlinks">
-      <li><a href="./" class="back">← Back to main portfolio</a></li>
-      <li><a href="#certs">Certifications</a></li>
-      <li><a href="#projects">Projects</a></li>
+      <li><a href="./" class="back">← Telecom portfolio</a></li>
+      <li><a href="#automation">Field automation</a></li>
+      <li><a href="#apps">Apps</a></li>
+      <li><a href="#cloud">Cloud &amp; DevOps</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#path">Learning path</a></li>
-      <li><a href="mailto:nour0gad@gmail.com" class="cv">Email me</a></li>
+      <li><a href="Nour_Gad_CV_Cloud_Software.pdf" class="cv" download>Cloud &amp; Software CV</a></li>
     </ul>
   </div>
 </nav>
@@ -438,98 +476,158 @@
 <header class="hero" id="top">
   <div class="wrap" style="grid-template-columns:1fr;">
     <div>
-      <span class="eyebrow">GOOGLE CLOUD ACE · KCNA · NTI DEVOPS</span>
-      <h1>Cloud &amp; DevOps</h1>
-      <div class="title-line">Nour Gad · Telecom engineer building toward cloud-native operations</div>
-      <p class="lede" style="max-width:720px;">Telecom networks are moving to cloud-native platforms, and I'm building the skills to move with them. This page shows where I am honestly: <strong>certified</strong>, with <strong>hands-on projects</strong> I run myself, and a clear path for what's next.</p>
+      <span class="eyebrow">GOOGLE CLOUD ACE · KCNA · 5 ANDROID APPS</span>
+      <h1>Cloud, Software &amp; Automation</h1>
+      <div class="title-line">Nour Gad · Telecom engineer who builds software</div>
+      <p class="lede" style="max-width:720px;">Alongside my telecom work I build tools and products: field-automation tools used on live projects, Android apps I take from idea to store, and cloud projects that back them. My cloud skills come from <strong>certified training and hands-on labs</strong> — not production operations — and this page shows exactly what I've built.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#projects">See projects</a>
+        <a class="btn btn-primary" href="Nour_Gad_CV_Cloud_Software.pdf" download>Cloud &amp; Software CV</a>
+        <a class="btn btn-ghost" href="#automation">Case studies</a>
         <a class="btn btn-ghost" href="https://github.com/nourGAD" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn-ghost" href="./">Main portfolio</a>
       </div>
     </div>
   </div>
 </header>
 
 <main id="main">
-<section id="certs">
+<section id="automation" class="alt">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">01 — Certifications</span>
-      <h2>Cloud credentials</h2>
+      <span class="eyebrow">01 — Field Automation</span>
+      <h2>Case studies</h2>
+      <p>Tools I built for real rollout problems. Each case study covers the problem, workflow, solution, and verified impact.</p>
     </div>
-    <div class="cert-grid">
-      <div class="cert-row"><div><h4>Google Cloud Associate Cloud Engineer</h4><p>Deploying, operating, and securing workloads on GCP.</p></div><span class="status done">Certified</span></div>
-      <div class="cert-row"><div><h4>Kubernetes &amp; Cloud Native Associate (KCNA)</h4><p>CNCF / Linux Foundation — passed Sept 2026.</p></div><span class="status done">Certified</span></div>
-      <div class="cert-row"><div><h4>Google Cloud PCA Cohort</h4><p>Ericsson-sponsored — ranked #8, Silver League.</p></div><span class="status done">Completed</span></div>
-      <div class="cert-row"><div><h4>NTI Egypt — DevOps Program</h4><p>Hands-on labs: containers, CI/CD, infrastructure as code.</p></div><span class="status done">Completed</span></div>
+    <div class="proj">
+      <h3>RBS Site Script Generator <span class="lab">In field use</span></h3>
+      <p>Turns site data — nodes, interfaces, VLANs, IPs — into validated Ericsson auto-integration scripts, so they load first time.</p>
+      <div class="meta"><span class="tag">JavaScript</span><span class="tag">XML generation</span><span class="tag">Validation</span></div>
+      <div class="links"><a href="case-rbs.html">Read case study →</a></div>
     </div>
+    <div class="proj">
+      <h3>MOP Generator <span class="lab">Live · GitHub Pages</span></h3>
+      <p>Generates site installation Methods of Procedure for RAN and microwave (TRM) work, for any country.</p>
+      <div class="meta"><span class="tag">JavaScript</span><span class="tag">Excel / PDF</span><span class="tag">GitHub Actions</span></div>
+      <div class="links"><a href="case-mop.html">Read case study →</a><a href="https://github.com/nourGAD/MOP-generator" target="_blank" rel="noopener">Repository →</a></div>
+    </div>
+    <p style="color:var(--ink-soft);font-size:0.9rem">More tools — Field Fix Book, ASP Productivity Dashboard, AI Site Photo QA, FieldOps — are on the <a href="./#tools" style="color:var(--navy-900)">telecom portfolio</a>.</p>
   </div>
 </section>
 
-<section id="projects" class="alt">
+<!-- ================= APPS ================= -->
+<section id="apps">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">02 — Hands-on</span>
-      <h2>Projects where I use it</h2>
-      <p>Real things I've built and run — not just course labs.</p>
+      <span class="eyebrow">02 — Mobile Apps</span>
+      <h2>Android apps I build and publish</h2>
+      <p>Independent products, taken from idea through build, backend, store listing, and release.</p>
     </div>
-    <div class="tool-grid">
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg></div>
-          <span class="badge live">Open source</span>
+    <div class="app-grid">
+      <article class="app">
+        <div class="app-head">
+          <div class="app-icon i-cv" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 14l2 2 4-4"/></svg></div>
+          <div>
+            <h3>CV Match</h3>
+            <span class="app-sub">Resume &amp; cover letter builder · Android</span>
+          </div>
+          <span class="badge live">Google Play · v1.3</span>
         </div>
-        <h3>Portfolio-as-Code</h3>
-        <p>This site, run like production: containerised with hardened NGINX, Kubernetes manifests with probes and security context, Terraform for Google Cloud Run, and a GitHub Actions pipeline that lints, link-checks, builds, and scans the image.</p>
-        <div class="tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Terraform</span><span class="tag">GitHub Actions</span><span class="tag">Trivy</span></div>
-        <div class="links"><a href="https://github.com/nourGAD/portfolio" target="_blank" rel="noopener">View repository →</a></div>
+        <p>Tailors a CV and cover letter to a specific job. Enter the target role, upload a CV or follow a guided template, and get documents written for that posting.</p>
+        <ul>
+          <li>Job-match score and ATS check — with or without a target job</li>
+          <li>Word and PDF export with selectable templates</li>
+          <li>CVs in Arabic, English, and French</li>
+          <li>Job-application reminders, share a job post straight into the app, cover-letter tones, CV length check, and backup</li>
+          <li>In-app update notices; release builds produced by a GitHub Actions pipeline</li>
+        </ul>
+        <div class="tags"><span class="tag">React Native (Expo)</span><span class="tag">DOCX / PDF export</span><span class="tag">GitHub Actions</span></div>
+        <div class="links"><a href="cv-match/privacy.html">Privacy policy →</a></div>
       </article>
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7h8M8 12h8M8 17h4"/><path d="M4 4h16v16H4z"/></svg></div>
-          <span class="badge internal">Internal</span>
+      <article class="app">
+        <div class="app-head">
+          <div class="app-icon i-car" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></div>
+          <div>
+            <h3>Qetaatak <span lang="ar" dir="rtl" class="ar">قطعتك</span></h3>
+            <span class="app-sub">Multi-category marketplace · Android</span>
+          </div>
+          <span class="badge proto">Ready for Google Play</span>
         </div>
-        <h3>Business System Integrations</h3>
-        <p>API-driven automation for training and commercial workflows: user provisioning and manager linking through the Docebo LMS API, and quotation and billing flows built on Salesforce, Zuora, and Stripe.</p>
-        <div class="tags"><span class="tag">REST APIs</span><span class="tag">Docebo</span><span class="tag">Salesforce</span><span class="tag">Zuora / Stripe</span></div>
+        <p>Started as a car spare-parts marketplace and grew into a multi-category one — cars and parts, phones, appliances, furniture, beauty, real estate, and more. Users post their own listings, and search also compares prices from other online stores.</p>
+        <ul>
+          <li>Open browsing; sign-in required only to contact a seller</li>
+          <li>In-app chat, plus phone and WhatsApp contact</li>
+          <li>"Notify me" alerts when a wanted part is posted</li>
+          <li>Price comparison across external stores — sort by cheapest or most trusted</li>
+          <li>Featured listings as a revenue model; fully bilingual Arabic / English</li>
+        </ul>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">Supabase</span><span class="tag">Search aggregation</span><span class="tag">Transactional email</span><span class="tag">AR / EN</span></div>
+        <div class="links"><a href="qetaatak/privacy.html">Privacy policy →</a></div>
       </article>
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h4l3-8 4 16 3-8h2"/></svg></div>
-          <span class="badge live">In use</span>
+      <article class="app app-wide">
+        <div class="app-head">
+          <div class="app-icon i-pharm" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></div>
+          <div>
+            <h3>Pharmacy Ordering App</h3>
+            <span class="app-sub">Built for a local pharmacy in Cairo · Android + web</span>
+          </div>
+          <span class="badge live">Pilot · APK &amp; web</span>
         </div>
-        <h3>CI/CD for Android Releases</h3>
-        <p>GitHub Actions pipelines that build signed Android App Bundles for my apps — replacing a paid cloud build service once its free quota ran out.</p>
-        <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Android builds</span><span class="tag">Secrets management</span></div>
-      </article>
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8z"/></svg></div>
-          <span class="badge live">In use</span>
+        <p>A complete ordering system for a neighbourhood pharmacy with delivery: customers order from their phone or the web, and the pharmacist manages stock, orders, and customers from an admin app.</p>
+        <div class="app-cols">
+          <ul>
+            <li>Separate customer and admin logins</li>
+            <li>One-tap reorder of past orders; optional prescription photo</li>
+            <li>Order status tracking and order chat with the pharmacy</li>
+            <li>Medicine reminders with daily dose times and "taken" check-offs</li>
+          </ul>
+          <ul>
+            <li>Admin imports products and prices from Excel, with stock and discounts</li>
+            <li>Push notifications to the admin for every new order</li>
+            <li>Requests for unavailable items, with price and availability replies</li>
+            <li>Customer list, direct messages, and broadcast offers</li>
+          </ul>
         </div>
-        <h3>App Backend on Google Cloud</h3>
-        <p>A Google Cloud backend serving AI meal logging for my calorie-tracker app, with per-user and app-wide daily usage limits to control cost.</p>
-        <div class="tags"><span class="tag">Google Cloud</span><span class="tag">APIs</span><span class="tag">Rate limiting</span></div>
+        <div class="tags"><span class="tag">Supabase</span><span class="tag">Firebase Cloud Messaging</span><span class="tag">Excel import</span><span class="tag">AR / EN</span></div>
       </article>
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 7h.01M7 17h.01"/></svg></div>
-          <span class="badge internal">Telecom</span>
-        </div>
-        <h3>OpenStack for Packet Core</h3>
-        <p>Prepared OpenStack VM environments to host packet core systems on a telecom project — where my telecom and cloud work meet.</p>
-        <div class="tags"><span class="tag">OpenStack</span><span class="tag">Virtualisation</span><span class="tag">Packet Core</span></div>
-      </article>
-      <article class="tool">
-        <div class="tool-top">
-          <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></div>
-          <span class="badge live">In use</span>
-        </div>
-        <h3>Serverless App Backends</h3>
-        <p>Supabase (Postgres, auth, storage) and Firebase Cloud Messaging behind my Android apps — schema design, row-level security, and push notifications.</p>
-        <div class="tags"><span class="tag">Supabase</span><span class="tag">PostgreSQL</span><span class="tag">Firebase</span></div>
-      </article>
+    </div>
+    <div class="also"><strong>Also in progress:</strong> Sahtein — a bilingual calorie &amp; diet tracker (<a href="sahtein/privacy.html">privacy</a>) · PDF Toolkit — offline PDF tools that never upload your files (<a href="https://nourgad.github.io/pdf-toolkit-privacy/" target="_blank" rel="noopener">privacy</a>).</div>
+  </div>
+</section>
+
+<section id="cloud" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">03 — Cloud &amp; DevOps</span>
+      <h2>Projects with architecture</h2>
+      <p>What I've actually set up, how the pieces connect, and where to see the code.</p>
+    </div>
+
+    <div class="proj">
+      <h3>Portfolio-as-Code <span class="lab">Open source</span></h3>
+      <p>This site, run like a production service: containerised, deployable to Kubernetes or Cloud Run, with every push checked by CI.</p>
+      <div class="flow"><div class="step"><b>git push</b>main branch</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>GitHub Actions</b>HTML lint · link check</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>IaC checks</b>kubeconform · terraform validate</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Docker build</b>non-root NGINX</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Smoke test + Trivy</b>health check · CVE scan</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>GHCR</b>image published</div></div>
+      <div class="meta"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Terraform</span><span class="tag">GitHub Actions</span><span class="tag">Trivy</span></div>
+      <div class="links"><a href="https://github.com/nourGAD/portfolio" target="_blank" rel="noopener">Repository →</a><a href="https://github.com/nourGAD/portfolio/actions" target="_blank" rel="noopener">CI runs →</a></div>
+    </div>
+
+    <div class="proj">
+      <h3>CI/CD for Android Releases <span class="lab">In use</span></h3>
+      <p>GitHub Actions pipelines that build my signed Android App Bundles, replacing a paid cloud build service once its free quota ran out.</p>
+      <div class="flow"><div class="step"><b>Push / tag</b>app repository</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>GitHub Actions</b>build runner</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Signing</b>keystore from encrypted secrets</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Signed .aab</b>build artifact</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Google Play Console</b>internal &amp; closed testing</div></div>
+      <div class="meta"><span class="tag">GitHub Actions</span><span class="tag">Android builds</span><span class="tag">Secrets</span></div>
+      <p style="margin-top:10px;font-size:0.82rem">App repositories are private.</p>
+    </div>
+
+    <div class="proj">
+      <h3>App Backends <span class="lab">In use</span></h3>
+      <p>Serverless backends behind my apps: Supabase for data, auth, and storage; Firebase for push notifications; and a Google Cloud service for AI meal logging with per-user and app-wide daily limits to control cost.</p>
+      <div class="flow"><div class="step"><b>Android app</b>Flutter / React Native</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Supabase</b>Postgres · auth · storage</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Firebase</b>push notifications</div><span class="arr" aria-hidden="true">→</span><div class="step"><b>Google Cloud</b>AI logging · usage limits</div></div>
+      <div class="meta"><span class="tag">Supabase</span><span class="tag">PostgreSQL</span><span class="tag">Firebase</span><span class="tag">Google Cloud</span></div>
+    </div>
+
+    <div class="proj">
+      <h3>Labs &amp; certified training <span class="lab">Training</span></h3>
+      <p>Hands-on labs from the NTI DevOps program, the Google Cloud PCA cohort, and KCNA preparation — including OpenStack VM environments for packet core components, containers, CI/CD, and infrastructure as code.</p>
+      <div class="meta"><span class="tag">OpenStack</span><span class="tag">Kubernetes</span><span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Jenkins</span></div>
     </div>
   </div>
 </section>
@@ -537,92 +635,22 @@
 <section id="skills">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">03 — Skills</span>
-      <h2>Used in projects vs. still learning</h2>
+      <span class="eyebrow">04 — Skills</span>
+      <h2>Used in projects vs. learning</h2>
     </div>
     <div class="skill-cols">
       <div class="skill-box">
-        <h3>Used hands-on</h3>
-        <span class="note">In the projects above</span>
-        <div class="tags"><span class="tag">Google Cloud</span><span class="tag">Docker</span><span class="tag">Kubernetes manifests</span><span class="tag">GitHub Actions</span><span class="tag">Linux</span><span class="tag">OpenStack</span><span class="tag">Supabase / PostgreSQL</span><span class="tag">Firebase</span><span class="tag">React / React Native</span><span class="tag">Flutter</span><span class="tag">REST APIs</span></div>
+        <h3>Used in my projects</h3>
+        <span class="note">In the apps and projects on this page</span>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">React Native</span><span class="tag">Flutter</span><span class="tag">Python</span><span class="tag">Supabase / PostgreSQL</span><span class="tag">Firebase</span><span class="tag">Google Cloud</span><span class="tag">Docker</span><span class="tag">Kubernetes manifests</span><span class="tag">GitHub Actions</span><span class="tag">Linux</span></div>
       </div>
       <div class="skill-box">
-        <h3>Learning &amp; lab experience</h3>
+        <h3>Training &amp; labs</h3>
         <span class="note">Courses, labs, and certification prep</span>
-        <div class="tags"><span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Jenkins</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Helm</span><span class="tag">Observability</span></div>
+        <div class="tags"><span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Jenkins</span><span class="tag">OpenStack</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Helm</span></div>
       </div>
     </div>
-  </div>
-</section>
-
-<section id="path" class="alt">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">04 — Learning Path</span>
-      <h2>Where I'm going next</h2>
-    </div>
-    <div class="path">
-      <div class="path-col done">
-        <div class="path-head"><span class="path-dot"></span>Completed</div>
-        <div class="path-item">
-          <h4>NTI Egypt — DevOps Program</h4>
-          <p>Hands-on labs across the DevOps toolchain: containers, CI/CD, and infrastructure as code.</p>
-        </div>
-        <div class="path-item">
-          <h4>Google Cloud PCA Cohort</h4>
-          <p>Ericsson-sponsored cohort — ranked #8 in the Silver League.</p>
-        </div>
-        <div class="path-item">
-          <h4>Google Cloud Associate Cloud Engineer</h4>
-          <p>Certified in deploying, operating, and securing workloads on GCP.</p>
-        </div>
-        <div class="path-item">
-          <h4>KCNA — Kubernetes &amp; Cloud Native</h4>
-          <p>CNCF certification, passed September 2026.</p>
-        </div>
-      </div>
-
-      <div class="path-col now">
-        <div class="path-head"><span class="path-dot"></span>Now</div>
-        <div class="path-item">
-          <h4>Ericsson Cloud Training Curriculum</h4>
-          <p>Ericsson's internal cloud track, starting with Cloud Native Concepts.</p>
-        </div>
-        <div class="path-item">
-          <h4>Computer Architecture</h4>
-          <p>University coursework on how processors, memory, and systems work underneath the software.</p>
-        </div>
-        <div class="path-item">
-          <h4>Python Programming</h4>
-          <p>Academic Python course — objects, graphics, and core programming fundamentals.</p>
-        </div>
-        <div class="path-item">
-          <h4>Learning by Building</h4>
-          <p>Shipping five apps end to end — React Native, Flutter, Supabase, Firebase, Google Cloud, and GitHub Actions release pipelines.</p>
-        </div>
-      </div>
-
-      <div class="path-col next">
-        <div class="path-head"><span class="path-dot"></span>Next</div>
-        <div class="path-item">
-          <h4>AWS Solutions Architect – Associate</h4>
-          <p>Multi-cloud architecture on AWS.</p>
-        </div>
-        <div class="path-item">
-          <h4>Microsoft Azure Fundamentals (AZ-900)</h4>
-          <p>Core Azure services and governance.</p>
-        </div>
-        <div class="path-item">
-          <h4>Certified Kubernetes Administrator (CKA)</h4>
-          <p>The step after KCNA — cluster operations and troubleshooting.</p>
-        </div>
-        <div class="path-item">
-          <h4>Linux Foundation SysAdmin (LFCS)</h4>
-          <p>Advanced Linux system administration.</p>
-        </div>
-      </div>
-    </div>
-
+    <p style="margin-top:20px;color:var(--ink-soft);font-size:0.92rem">Certifications and what I'm studying now are listed once, on the <a href="./#credentials" style="color:var(--navy-900);font-weight:600">telecom portfolio</a>.</p>
   </div>
 </section>
 </main>
@@ -632,7 +660,6 @@
     <div class="section-head">
       <span class="eyebrow">Contact</span>
       <h2>Let's talk</h2>
-      <p>For my full telecom background, see the <a href="./" style="color:var(--amber-soft)">main portfolio</a>.</p>
     </div>
     <div class="contact-grid">
       <a class="contact-card" href="mailto:nour0gad@gmail.com">
@@ -653,7 +680,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Nour Gad · Cairo, Egypt</span>
+    <span>© <span id="yr">2026</span> Nour Gad · Cairo &amp; Riyadh</span>
     <span><a href="./">Main portfolio</a></span>
   </div>
 </footer>
