@@ -256,3 +256,7 @@ nav .navlinks .ext{color:#a8dfff}
 #products article img{transition:transform .5s ease}
 #products article:hover img:not(.v21-product-icon){transform:scale(1.03)}
 @media (prefers-reduced-motion: reduce){.v3-pre{opacity:1;transform:none;transition:none}.v22-portrait img{animation:none}.tool:hover,.rec-card:hover,#products article:hover{transform:none}}
+
+.v3-lang{display:inline-flex;gap:6px;align-items:center;font:600 .78rem/1 "IBM Plex Mono",monospace;letter-spacing:.06em;margin-inline-end:10px}
+.v2-controls .v3-lang a,.v3-lang a{color:#fff;opacity:.8;text-decoration:none;border:0;padding:2px 3px;background:none}.v3-lang{color:#9fb0c8}.v3-lang a:hover{opacity:1;text-decoration:underline}
+.v3-lang [aria-current]{color:#F2A64B}
