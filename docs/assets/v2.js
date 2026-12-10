@@ -31,3 +31,68 @@
   if(analytics){const output=document.querySelector('#analytics-status');const show=()=>{try{if(sessionStorage.getItem('ng-analytics')==='yes'){const count=Number(sessionStorage.getItem('ng-views')||0)+1;sessionStorage.setItem('ng-views',String(count));analytics.checked=true;output.textContent=t('Page views in this tab: ','مشاهدات الصفحات في هذه الجلسة: ')+count}else output.textContent=t('Local analytics disabled.','الإحصاءات المحلية معطلة.')}catch{output.textContent=t('Session storage is unavailable.','التخزين المؤقت غير متاح.')}};analytics.addEventListener('change',()=>{try{if(analytics.checked){sessionStorage.setItem('ng-analytics','yes');show()}else{sessionStorage.removeItem('ng-analytics');sessionStorage.removeItem('ng-views');show()}}catch{analytics.checked=false}});show()}
   else {try{if(sessionStorage.getItem('ng-analytics')==='yes')sessionStorage.setItem('ng-views',String(Number(sessionStorage.getItem('ng-views')||0)+1))}catch{}}
 })();
+
+
+(() => {
+  const map=document.querySelector('[data-v21-map]');
+  if(!map)return;
+  const buttons=[...map.querySelectorAll('[data-country-code]')];
+  const markers=[...map.querySelectorAll('[data-map-code]')];
+  const result=map.querySelector('[data-map-result]');
+  function select(button){
+    const code=button.dataset.countryCode;
+    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+    markers.forEach(m=>m.classList.toggle('active',m.dataset.mapCode===code));
+    result.textContent=button.textContent.trim()+' — part of Nour’s regional on-site and remote field delivery footprint.';
+  }
+  buttons.forEach(b=>b.addEventListener('click',()=>select(b)));
+  select(buttons[0]);
+})();
+
+// Field-to-future: intentional interaction and optional motion, no external dependencies.
+(() => {
+  const loop=document.querySelector('[data-field-loop]');
+  if(!loop)return;
+  const stages=[
+    ['01 / OBSERVE','Start with the reality on site.','Real installation, integration and commissioning work reveals where teams lose time, face ambiguity or repeat mistakes. That is where useful innovation begins.','#experience','Explore field experience'],
+    ['02 / BUILD','Turn repeated work into reliable tools.','MOP generation, RBS scripts, dashboards and AI-assisted photo QA are examples of moving from manual friction to repeatable, practical engineering solutions.','#tools','Explore automation tools'],
+    ['03 / ENABLE','Make expertise transferable.','Technical mentoring, training and certification give engineers the confidence to apply knowledge, improve quality and deliver more consistently.','#impact','Explore delivery impact'],
+    ['04 / SHARE','Create a culture of shared knowledge.','Field Fix Book is one example of making lessons accessible beyond the individual engineer. The goal is a community that learns from real experience and improves together.','#tools','Explore shared tools']
+  ];
+  const buttons=[...loop.querySelectorAll('[data-loop-stage]')];
+  buttons.forEach(button=>button.addEventListener('click',()=>{
+    const stage=stages[Number(button.dataset.loopStage)];
+    if(!stage)return;
+    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+    loop.querySelector('[data-loop-label]').textContent=stage[0];
+    loop.querySelector('[data-loop-title]').textContent=stage[1];
+    loop.querySelector('[data-loop-copy]').textContent=stage[2];
+    const link=loop.querySelector('[data-loop-link]');
+    link.href=stage[3];link.textContent=stage[4]+' ↗';
+  }));
+  const motion=matchMedia('(prefers-reduced-motion: reduce)');
+  if(!motion.matches){
+    const progress=document.createElement('div');progress.className='v22-progress';progress.setAttribute('aria-hidden','true');document.body.append(progress);
+    let queued=false;
+    const update=()=>{queued=false;const max=document.documentElement.scrollHeight-innerHeight;progress.style.transform='scaleX('+Math.max(0,Math.min(1,max>0?scrollY/max:0))+')'};
+    addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(update)}},{passive:true});update();
+    if('IntersectionObserver' in window){
+      const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('v22-enter');observer.unobserve(entry.target)}}),{threshold:.12});
+      document.querySelectorAll('#impact .v2-card,#tracks .v2-card,#products article,.v22-community,.v21-services .v2-card').forEach(el=>observer.observe(el));
+    }
+  }
+})();
+
+(()=>{
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  const sel='.section-head,.job,.tool,.rec-card,.rec-feature,.awards,.country-panel,.about-text,.comp-card,.cert-list,.v21-map-shell,.contact-card,#software .devops-cta';
+  const els=[...document.querySelectorAll(sel)];
+  els.forEach((el,i)=>{el.classList.add('v3-pre');el.style.transitionDelay=((i%4)*70)+'ms'});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v3-in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(el=>io.observe(el));
+  const nums=[...document.querySelectorAll('#impact .v2-number,.hl b')];
+  const run=el=>{const t=el.textContent.trim();const m=t.match(/^(\d+)(.*)$/);if(!m)return;const end=+m[1],suf=m[2];const t0=performance.now(),d=1100;
+    const step=now=>{const k=Math.min(1,(now-t0)/d);const v=Math.round(end*(1-Math.pow(1-k,3)));el.textContent=v+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+  const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);io2.unobserve(e.target)}}),{threshold:.6});
+  nums.forEach(el=>io2.observe(el));
+})();
