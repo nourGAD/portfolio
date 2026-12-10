@@ -11,11 +11,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="RBS Site Script Generator — Case Study · Nour Gad">
 <meta property="og:description" content="How Nour Gad built a browser tool that generates validated Ericsson RBS auto-integration scripts from the TRM IP plan, reducing integration time and human error.">
-<meta property="og:url" content="https://nourgad.github.io/portfolio/case-rbs.html">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A1128'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23F2A64B'%3ENG%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta property="og:url" content="https://nourgad.github.io/case-rbs.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='10'%20fill='%230A1128'/%3E%3Ctext%20x='50%25'%20y='58%25'%20text-anchor='middle'%20font-family='Arial'%20font-weight='700'%20font-size='28'%20fill='%23F2A64B'%3ENG%3C/text%3E%3C/svg%3E">
 <style>
   :root{
     --navy-950:#0A1128;
@@ -468,7 +465,7 @@
   .facts-row div{background:#fff;padding:14px 16px;font-size:0.86rem;color:var(--ink-soft);}
   .facts-row b{display:block;font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber-ink);margin-bottom:4px;}
 </style>
-</head>
+<meta property="og:image" content="https://nourgad.github.io/img/nour.png"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/v2.css"><script defer src="assets/v2.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Primary">
@@ -480,7 +477,7 @@
       <li><a href="./">Telecom portfolio</a></li>
       <li><a href="mailto:nour0gad@gmail.com" class="cv">Email me</a></li>
     </ul>
-  </div>
+  <div class="v2-controls"><a hreflang="ar" href="ar.html#cases" lang="ar">العربية</a><button type="button" data-theme-toggle aria-pressed="false">Dark</button></div></div>
 </nav>
 
 <header class="hero" id="top">
@@ -502,12 +499,12 @@
 
     <h2>How it works</h2>
     <p><strong>Quick mode</strong> handles many sites at once: paste the TRM rows straight from Excel, set the radios per site, and download one folder per site. Every site shows <em>Ready</em> or its problems in plain words, and sites with problems are left out of the download until fixed.</p>
-    <figure class="shot"><img src="img/rbs-quick.webp" alt="Quick mode table with three demo sites: two ready, one with two problems highlighted in red" loading="lazy" width="1400" height="1005"><figcaption>Quick mode with made-up demo data. DEMO003 has a gateway outside its subnet and a VLAN clash, so it is held back from the download.</figcaption></figure>
+    <figure class="shot"><img src="img/rbs-quick.webp" alt="Quick mode table with three demo sites: two ready, one with two problems highlighted in red" loading="lazy" width="1400" height="1005" decoding="async"><figcaption>Quick mode with made-up demo data. DEMO003 has a gateway outside its subnet and a VLAN clash, so it is held back from the download.</figcaption></figure>
     <p><strong>Advanced mode</strong> is a five-step builder — start, site &amp; node, interfaces, review, validate &amp; generate — and can import existing ENM files or reuse a known-good site as a <strong>project template</strong>, changing only the site values.</p>
-    <figure class="shot"><img src="img/rbs-advanced.webp" alt="Advanced mode start screen with a five-step workflow rail" loading="lazy" width="1400" height="900"><figcaption>Advanced mode: import ENM files, start from scratch, load an example, or use a project template.</figcaption></figure>
+    <figure class="shot"><img src="img/rbs-advanced.webp" alt="Advanced mode start screen with a five-step workflow rail" loading="lazy" width="1400" height="900" decoding="async"><figcaption>Advanced mode: import ENM files, start from scratch, load an example, or use a project template.</figcaption></figure>
 
     <h2>Architecture</h2>
-    <figure class="diagram"><svg class="dg" viewBox="0 0 780 270" role="img" aria-label="RBS Site Script Generator — architecture"><defs><marker id="ah-rbs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B9701F"/></marker></defs><rect class="bx" x="10" y="50" width="140" height="62" rx="6"/><text class="t" x="80.0" y="74.0" text-anchor="middle">TRM sheet rows</text><text class="s" x="80.0" y="90.0" text-anchor="middle">pasted from Excel</text><rect class="bx" x="10" y="158" width="140" height="62" rx="6"/><text class="t" x="80.0" y="175.0" text-anchor="middle">ENM files</text><text class="s" x="80.0" y="191.0" text-anchor="middle">import existing</text><text class="s" x="80.0" y="205.0" text-anchor="middle">Site Basic / Equipment</text><rect class="grp" x="178" y="22" width="420" height="226" rx="8"/><text class="gl" x="190" y="38">IN THE BROWSER — NOTHING IS UPLOADED</text><rect class="bx" x="196" y="104" width="118" height="64" rx="6"/><text class="t" x="255.0" y="129.0" text-anchor="middle">Parser &amp; form</text><text class="s" x="255.0" y="145.0" text-anchor="middle">sites, VLANs, IPs</text><rect class="ba" x="334" y="92" width="128" height="88" rx="6"/><text class="t" x="398.0" y="115.0" text-anchor="middle">Validation engine</text><text class="s" x="398.0" y="131.0" text-anchor="middle">VLAN · IP · gateway</text><text class="s" x="398.0" y="145.0" text-anchor="middle">RI port · naming</text><text class="s" x="398.0" y="159.0" text-anchor="middle">checked twice</text><rect class="bx" x="482" y="104" width="102" height="64" rx="6"/><text class="t" x="533.0" y="122.0" text-anchor="middle">XML generator</text><text class="s" x="533.0" y="138.0" text-anchor="middle">builder or</text><text class="s" x="533.0" y="152.0" text-anchor="middle">project template</text><rect class="bd" x="626" y="96" width="144" height="82" rx="6"/><text class="tw" x="698.0" y="116.0" text-anchor="middle">ZIP per site</text><text class="sw" x="698.0" y="132.0" text-anchor="middle">Site Basic</text><text class="sw" x="698.0" y="146.0" text-anchor="middle">Site Equipment</text><text class="sw" x="698.0" y="160.0" text-anchor="middle">RBS Summary</text><path class="ar" d="M150,81 L196,124" marker-end="url(#ah-rbs)"/><path class="ar" d="M150,189 L196,150" marker-end="url(#ah-rbs)"/><path class="ar" d="M314,136 L334,136" marker-end="url(#ah-rbs)"/><path class="ar" d="M462,136 L482,136" marker-end="url(#ah-rbs)"/><path class="ar" d="M584,136 L626,136" marker-end="url(#ah-rbs)"/><path class="ar" d="M398,180 L398,214 L255,214 L255,170" marker-end="url(#ah-rbs)"/><text class="nt" x="326" y="232" text-anchor="middle">errors shown in plain words, files blocked until fixed</text></svg><figcaption>RBS Site Script Generator — architecture</figcaption></figure>
+    <figure class="diagram"><svg class="dg" viewbox="0 0 780 270" role="img" aria-label="RBS Site Script Generator — architecture"><defs><marker id="ah-rbs" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B9701F"></path></marker></defs><rect class="bx" x="10" y="50" width="140" height="62" rx="6"></rect><text class="t" x="80.0" y="74.0" text-anchor="middle">TRM sheet rows</text><text class="s" x="80.0" y="90.0" text-anchor="middle">pasted from Excel</text><rect class="bx" x="10" y="158" width="140" height="62" rx="6"></rect><text class="t" x="80.0" y="175.0" text-anchor="middle">ENM files</text><text class="s" x="80.0" y="191.0" text-anchor="middle">import existing</text><text class="s" x="80.0" y="205.0" text-anchor="middle">Site Basic / Equipment</text><rect class="grp" x="178" y="22" width="420" height="226" rx="8"></rect><text class="gl" x="190" y="38">IN THE BROWSER — NOTHING IS UPLOADED</text><rect class="bx" x="196" y="104" width="118" height="64" rx="6"></rect><text class="t" x="255.0" y="129.0" text-anchor="middle">Parser &amp; form</text><text class="s" x="255.0" y="145.0" text-anchor="middle">sites, VLANs, IPs</text><rect class="ba" x="334" y="92" width="128" height="88" rx="6"></rect><text class="t" x="398.0" y="115.0" text-anchor="middle">Validation engine</text><text class="s" x="398.0" y="131.0" text-anchor="middle">VLAN · IP · gateway</text><text class="s" x="398.0" y="145.0" text-anchor="middle">RI port · naming</text><text class="s" x="398.0" y="159.0" text-anchor="middle">checked twice</text><rect class="bx" x="482" y="104" width="102" height="64" rx="6"></rect><text class="t" x="533.0" y="122.0" text-anchor="middle">XML generator</text><text class="s" x="533.0" y="138.0" text-anchor="middle">builder or</text><text class="s" x="533.0" y="152.0" text-anchor="middle">project template</text><rect class="bd" x="626" y="96" width="144" height="82" rx="6"></rect><text class="tw" x="698.0" y="116.0" text-anchor="middle">ZIP per site</text><text class="sw" x="698.0" y="132.0" text-anchor="middle">Site Basic</text><text class="sw" x="698.0" y="146.0" text-anchor="middle">Site Equipment</text><text class="sw" x="698.0" y="160.0" text-anchor="middle">RBS Summary</text><path class="ar" d="M150,81 L196,124" marker-end="url(#ah-rbs)"></path><path class="ar" d="M150,189 L196,150" marker-end="url(#ah-rbs)"></path><path class="ar" d="M314,136 L334,136" marker-end="url(#ah-rbs)"></path><path class="ar" d="M462,136 L482,136" marker-end="url(#ah-rbs)"></path><path class="ar" d="M584,136 L626,136" marker-end="url(#ah-rbs)"></path><path class="ar" d="M398,180 L398,214 L255,214 L255,170" marker-end="url(#ah-rbs)"></path><text class="nt" x="326" y="232" text-anchor="middle">errors shown in plain words, files blocked until fixed</text></svg><figcaption>RBS Site Script Generator — architecture</figcaption></figure>
 
     <h2>Checks that block generation</h2>
     <ul>
@@ -545,10 +542,10 @@
       <a class="contact-card" href="tel:+201040056434">
         <span class="eyebrow">Phone</span><div class="val">+201040056434</div>
       </a>
-      <a class="contact-card" href="https://linkedin.com/in/nour-gad" target="_blank" rel="noopener">
+      <a class="contact-card" href="https://linkedin.com/in/nour-gad" target="_blank" rel="noopener noreferrer">
         <span class="eyebrow">LinkedIn</span><div class="val">linkedin.com/in/nour-gad</div>
       </a>
-      <a class="contact-card" href="https://github.com/nourGAD" target="_blank" rel="noopener">
+      <a class="contact-card" href="https://github.com/nourGAD" target="_blank" rel="noopener noreferrer">
         <span class="eyebrow">GitHub</span><div class="val">github.com/nourGAD</div>
       </a>
     </div>
@@ -562,19 +559,5 @@
   </div>
 </footer>
 
-<script>
-  (function(){
-    var btn=document.querySelector('.menu-btn'), list=document.getElementById('navlinks');
-    btn.addEventListener('click',function(){
-      var open=list.classList.toggle('open');
-      btn.setAttribute('aria-expanded',open);
-      btn.textContent=open?'CLOSE':'MENU';
-    });
-    list.addEventListener('click',function(e){
-      if(e.target.tagName==='A'){list.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='MENU';}
-    });
-    document.getElementById('yr').textContent=new Date().getFullYear();
-  })();
-</script>
 </body>
 </html>

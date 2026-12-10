@@ -11,11 +11,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="MOP Generator — Case Study · Nour Gad">
 <meta property="og:description" content="How Nour Gad built a browser app that builds time-phased installation MOPs for RAN and microwave work in any country, exported to Excel and PDF.">
-<meta property="og:url" content="https://nourgad.github.io/portfolio/case-mop.html">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A1128'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23F2A64B'%3ENG%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta property="og:url" content="https://nourgad.github.io/case-mop.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='10'%20fill='%230A1128'/%3E%3Ctext%20x='50%25'%20y='58%25'%20text-anchor='middle'%20font-family='Arial'%20font-weight='700'%20font-size='28'%20fill='%23F2A64B'%3ENG%3C/text%3E%3C/svg%3E">
 <style>
   :root{
     --navy-950:#0A1128;
@@ -468,7 +465,7 @@
   .facts-row div{background:#fff;padding:14px 16px;font-size:0.86rem;color:var(--ink-soft);}
   .facts-row b{display:block;font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber-ink);margin-bottom:4px;}
 </style>
-</head>
+<meta property="og:image" content="https://nourgad.github.io/img/nour.png"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/v2.css"><script defer src="assets/v2.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Primary">
@@ -480,7 +477,7 @@
       <li><a href="./">Telecom portfolio</a></li>
       <li><a href="mailto:nour0gad@gmail.com" class="cv">Email me</a></li>
     </ul>
-  </div>
+  <div class="v2-controls"><a hreflang="ar" href="ar.html#cases" lang="ar">العربية</a><button type="button" data-theme-toggle aria-pressed="false">Dark</button></div></div>
 </nav>
 
 <header class="hero" id="top">
@@ -503,13 +500,13 @@
     <h2>How it works</h2>
     <p>Pick <strong>RAN</strong> (site installation) or <strong>TRM</strong> (microwave links), enter the country, site or link types, equipment, unit install times, and the approved outage window. The app plans each type day by day, flags anything that runs past the outage window, and lets you move, add, or remove steps on a timeline.</p>
     <div class="shot-grid">
-      <figure class="shot"><img src="img/mop-ran.webp" alt="RAN mode: four site types with day plans and a two-day timeline" loading="lazy" width="1400" height="900"><figcaption>RAN mode — site types, day plans, and the step timeline.</figcaption></figure>
-      <figure class="shot"><img src="img/mop-trm.webp" alt="TRM mode: microwave link types with swap methods and outage windows" loading="lazy" width="1400" height="900"><figcaption>TRM mode — link types, swap methods, and outage checks.</figcaption></figure>
+      <figure class="shot"><img src="img/mop-ran.webp" alt="RAN mode: four site types with day plans and a two-day timeline" loading="lazy" width="1400" height="900" decoding="async"><figcaption>RAN mode — site types, day plans, and the step timeline.</figcaption></figure>
+      <figure class="shot"><img src="img/mop-trm.webp" alt="TRM mode: microwave link types with swap methods and outage windows" loading="lazy" width="1400" height="900" decoding="async"><figcaption>TRM mode — link types, swap methods, and outage checks.</figcaption></figure>
     </div>
     <p style="font-size:0.85rem">Screenshots show the app's built-in example setups, not a customer project.</p>
 
     <h2>Architecture</h2>
-    <figure class="diagram"><svg class="dg" viewBox="0 0 780 300" role="img" aria-label="MOP Generator — architecture"><defs><marker id="ah-mop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B9701F"/></marker></defs><rect class="bx" x="10" y="40" width="150" height="70" rx="6"/><text class="t" x="85.0" y="61.0" text-anchor="middle">Setup inputs</text><text class="s" x="85.0" y="77.0" text-anchor="middle">country, site / link types</text><text class="s" x="85.0" y="91.0" text-anchor="middle">unit times, outage rules</text><rect class="bx" x="10" y="134" width="150" height="58" rx="6"/><text class="t" x="85.0" y="156.0" text-anchor="middle">Saved setup</text><text class="s" x="85.0" y="172.0" text-anchor="middle">.json shared in the team</text><rect class="grp" x="186" y="18" width="384" height="190" rx="8"/><text class="gl" x="198" y="34">BROWSER APP · INSTALLABLE · WORKS OFFLINE</text><rect class="ba" x="204" y="58" width="166" height="80" rx="6"/><text class="t" x="287.0" y="77.0" text-anchor="middle">Scheduling engine</text><text class="s" x="287.0" y="93.0" text-anchor="middle">RAN or TRM mode</text><text class="s" x="287.0" y="107.0" text-anchor="middle">2–4 day plan per type</text><text class="s" x="287.0" y="121.0" text-anchor="middle">outage window check</text><rect class="bx" x="390" y="58" width="162" height="80" rx="6"/><text class="t" x="471.0" y="84.0" text-anchor="middle">Timeline &amp; step editor</text><text class="s" x="471.0" y="100.0" text-anchor="middle">move, add, remove steps</text><text class="s" x="471.0" y="114.0" text-anchor="middle">auto-balance days</text><rect class="bx" x="204" y="148" width="348" height="50" rx="6"/><text class="t" x="378.0" y="166.0" text-anchor="middle">No backend</text><text class="s" x="378.0" y="182.0" text-anchor="middle">all processing stays in the browser · no data leaves the PC</text><rect class="bd" x="606" y="40" width="164" height="70" rx="6"/><text class="tw" x="688.0" y="61.0" text-anchor="middle">Excel MOP</text><text class="sw" x="688.0" y="77.0" text-anchor="middle">dashboard, sheet per type</text><text class="sw" x="688.0" y="91.0" text-anchor="middle">connections, site tracker</text><rect class="bd" x="606" y="128" width="164" height="52" rx="6"/><text class="tw" x="688.0" y="147.0" text-anchor="middle">PDF MOP</text><text class="sw" x="688.0" y="163.0" text-anchor="middle">printable copy</text><path class="ar" d="M160,75 L204,90" marker-end="url(#ah-mop)"/><path class="ar" d="M160,163 L204,120" marker-end="url(#ah-mop)"/><path class="ar" d="M370,98 L390,98" marker-end="url(#ah-mop)"/><path class="ar" d="M552,88 L606,75" marker-end="url(#ah-mop)"/><path class="ar" d="M552,110 L606,150" marker-end="url(#ah-mop)"/><rect class="bx" x="10" y="236" width="170" height="46" rx="6"/><text class="t" x="95.0" y="263.0" text-anchor="middle">GitHub repository</text><rect class="bx" x="214" y="236" width="170" height="46" rx="6"/><text class="t" x="299.0" y="263.0" text-anchor="middle">GitHub Actions</text><rect class="ba" x="418" y="236" width="170" height="46" rx="6"/><text class="t" x="503.0" y="263.0" text-anchor="middle">GitHub Pages (live)</text><rect class="bx" x="622" y="236" width="148" height="46" rx="6"/><text class="t" x="696.0" y="263.0" text-anchor="middle">Docker / NGINX option</text><path class="ar" d="M180,259 L214,259" marker-end="url(#ah-mop)"/><path class="ar" d="M384,259 L418,259" marker-end="url(#ah-mop)"/><text class="nt" x="10" y="226" text-anchor="start">DEPLOYMENT</text></svg><figcaption>MOP Generator — architecture</figcaption></figure>
+    <figure class="diagram"><svg class="dg" viewbox="0 0 780 300" role="img" aria-label="MOP Generator — architecture"><defs><marker id="ah-mop" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B9701F"></path></marker></defs><rect class="bx" x="10" y="40" width="150" height="70" rx="6"></rect><text class="t" x="85.0" y="61.0" text-anchor="middle">Setup inputs</text><text class="s" x="85.0" y="77.0" text-anchor="middle">country, site / link types</text><text class="s" x="85.0" y="91.0" text-anchor="middle">unit times, outage rules</text><rect class="bx" x="10" y="134" width="150" height="58" rx="6"></rect><text class="t" x="85.0" y="156.0" text-anchor="middle">Saved setup</text><text class="s" x="85.0" y="172.0" text-anchor="middle">.json shared in the team</text><rect class="grp" x="186" y="18" width="384" height="190" rx="8"></rect><text class="gl" x="198" y="34">BROWSER APP · INSTALLABLE · WORKS OFFLINE</text><rect class="ba" x="204" y="58" width="166" height="80" rx="6"></rect><text class="t" x="287.0" y="77.0" text-anchor="middle">Scheduling engine</text><text class="s" x="287.0" y="93.0" text-anchor="middle">RAN or TRM mode</text><text class="s" x="287.0" y="107.0" text-anchor="middle">2–4 day plan per type</text><text class="s" x="287.0" y="121.0" text-anchor="middle">outage window check</text><rect class="bx" x="390" y="58" width="162" height="80" rx="6"></rect><text class="t" x="471.0" y="84.0" text-anchor="middle">Timeline &amp; step editor</text><text class="s" x="471.0" y="100.0" text-anchor="middle">move, add, remove steps</text><text class="s" x="471.0" y="114.0" text-anchor="middle">auto-balance days</text><rect class="bx" x="204" y="148" width="348" height="50" rx="6"></rect><text class="t" x="378.0" y="166.0" text-anchor="middle">No backend</text><text class="s" x="378.0" y="182.0" text-anchor="middle">all processing stays in the browser · no data leaves the PC</text><rect class="bd" x="606" y="40" width="164" height="70" rx="6"></rect><text class="tw" x="688.0" y="61.0" text-anchor="middle">Excel MOP</text><text class="sw" x="688.0" y="77.0" text-anchor="middle">dashboard, sheet per type</text><text class="sw" x="688.0" y="91.0" text-anchor="middle">connections, site tracker</text><rect class="bd" x="606" y="128" width="164" height="52" rx="6"></rect><text class="tw" x="688.0" y="147.0" text-anchor="middle">PDF MOP</text><text class="sw" x="688.0" y="163.0" text-anchor="middle">printable copy</text><path class="ar" d="M160,75 L204,90" marker-end="url(#ah-mop)"></path><path class="ar" d="M160,163 L204,120" marker-end="url(#ah-mop)"></path><path class="ar" d="M370,98 L390,98" marker-end="url(#ah-mop)"></path><path class="ar" d="M552,88 L606,75" marker-end="url(#ah-mop)"></path><path class="ar" d="M552,110 L606,150" marker-end="url(#ah-mop)"></path><rect class="bx" x="10" y="236" width="170" height="46" rx="6"></rect><text class="t" x="95.0" y="263.0" text-anchor="middle">GitHub repository</text><rect class="bx" x="214" y="236" width="170" height="46" rx="6"></rect><text class="t" x="299.0" y="263.0" text-anchor="middle">GitHub Actions</text><rect class="ba" x="418" y="236" width="170" height="46" rx="6"></rect><text class="t" x="503.0" y="263.0" text-anchor="middle">GitHub Pages (live)</text><rect class="bx" x="622" y="236" width="148" height="46" rx="6"></rect><text class="t" x="696.0" y="263.0" text-anchor="middle">Docker / NGINX option</text><path class="ar" d="M180,259 L214,259" marker-end="url(#ah-mop)"></path><path class="ar" d="M384,259 L418,259" marker-end="url(#ah-mop)"></path><text class="nt" x="10" y="226" text-anchor="start">DEPLOYMENT</text></svg><figcaption>MOP Generator — architecture</figcaption></figure>
 
     <h2>What the export contains</h2>
     <ul>
@@ -524,7 +521,7 @@
 
     <h2>Impact</h2>
     <p>Teams can produce a complete, consistent MOP from site data instead of drafting one by hand, with the same structure in every country. <strong>Before vs. after:</strong> no timed comparison has been recorded yet, so no time saving is claimed here.</p>
-    <p style="margin-top:16px"><a class="btn btn-ghost" style="color:var(--navy-900);border-color:var(--line)" href="https://github.com/nourGAD/MOP-generator" target="_blank" rel="noopener">View the repository →</a></p>
+    <p style="margin-top:16px"><a class="btn btn-ghost" style="color:var(--navy-900);border-color:var(--line)" href="https://github.com/nourGAD/MOP-generator" target="_blank" rel="noopener noreferrer">View the repository →</a></p>
 
     <p style="margin-top:36px"><a class="btn btn-primary" href="devops.html">← Back to case studies</a></p>
   </div>
@@ -544,10 +541,10 @@
       <a class="contact-card" href="tel:+201040056434">
         <span class="eyebrow">Phone</span><div class="val">+201040056434</div>
       </a>
-      <a class="contact-card" href="https://linkedin.com/in/nour-gad" target="_blank" rel="noopener">
+      <a class="contact-card" href="https://linkedin.com/in/nour-gad" target="_blank" rel="noopener noreferrer">
         <span class="eyebrow">LinkedIn</span><div class="val">linkedin.com/in/nour-gad</div>
       </a>
-      <a class="contact-card" href="https://github.com/nourGAD" target="_blank" rel="noopener">
+      <a class="contact-card" href="https://github.com/nourGAD" target="_blank" rel="noopener noreferrer">
         <span class="eyebrow">GitHub</span><div class="val">github.com/nourGAD</div>
       </a>
     </div>
@@ -561,19 +558,5 @@
   </div>
 </footer>
 
-<script>
-  (function(){
-    var btn=document.querySelector('.menu-btn'), list=document.getElementById('navlinks');
-    btn.addEventListener('click',function(){
-      var open=list.classList.toggle('open');
-      btn.setAttribute('aria-expanded',open);
-      btn.textContent=open?'CLOSE':'MENU';
-    });
-    list.addEventListener('click',function(e){
-      if(e.target.tagName==='A'){list.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='MENU';}
-    });
-    document.getElementById('yr').textContent=new Date().getFullYear();
-  })();
-</script>
 </body>
 </html>
