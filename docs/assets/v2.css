@@ -277,3 +277,16 @@ nav .navlinks .ext{color:#a8dfff}
 .rec-dot{width:8px;height:8px;border-radius:50%;background:#C7CCDA;transition:width .3s,background .3s}
 .rec-dot.on{width:22px;border-radius:5px;background:#F2A64B}
 [data-theme="dark"] .rec-btn{background:#182449;color:#fff;border-color:#2B3868}
+
+/* experience: collapsible extra achievements */
+.job-more{margin:-4px 0 16px}
+.job-more summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.88rem;color:#0F1A38;padding:6px 0;border-bottom:1px solid #F2A64B}
+.job-more summary::-webkit-details-marker{display:none}
+.job-more summary::after{content:"+";color:#9A5F1E;font-size:1.05rem;transition:transform .25s}
+.job-more[open] summary::after{transform:rotate(45deg)}
+.job-more[open] summary{margin-bottom:10px}
+.job-more ul{animation:v3-drop .35s ease both}
+@keyframes v3-drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+[data-theme="dark"] .job-more summary{color:#fff}
+@media print{.job-more>ul{display:block}.job-more summary{display:none}}
+@media (prefers-reduced-motion: reduce){.job-more ul{animation:none}}
