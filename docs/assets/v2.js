@@ -85,7 +85,7 @@
 
 (()=>{
   if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
-  const sel='.section-head,.job,.tool,.rec-card,.rec-feature,.awards,.country-panel,.about-text,.comp-card,.cert-list,.v21-map-shell,.contact-card,#software .devops-cta';
+  const sel='.section-head,.job,.tool,.rec-carousel,.rec-feature,.awards,.country-panel,.about-text,.comp-card,.cert-list,.v21-map-shell,.contact-card,#software .devops-cta';
   const els=[...document.querySelectorAll(sel)];
   els.forEach((el,i)=>{el.classList.add('v3-pre');el.style.transitionDelay=((i%4)*70)+'ms'});
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v3-in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
@@ -95,4 +95,25 @@
     const step=now=>{const k=Math.min(1,(now-t0)/d);const v=Math.round(end*(1-Math.pow(1-k,3)));el.textContent=v+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
   const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);io2.unobserve(e.target)}}),{threshold:.6});
   nums.forEach(el=>io2.observe(el));
+})();
+
+(()=>{
+  document.querySelectorAll('[data-carousel]').forEach(root=>{
+    const track=root.querySelector('.rec-track'); const cards=[...track.children]; const dots=root.querySelector('.rec-dots');
+    cards.forEach((c,i)=>{const d=document.createElement('span');d.className='rec-dot';dots.appendChild(d)});
+    const step=()=>cards[0].getBoundingClientRect().width+parseFloat(getComputedStyle(track).columnGap||getComputedStyle(track).gap||0);
+    const idx=()=>Math.round(track.scrollLeft/step());
+    const atEnd=()=>track.scrollLeft+track.clientWidth>=track.scrollWidth-4;
+    const go=dir=>{ if(dir>0&&atEnd()) track.scrollTo({left:0,behavior:'smooth'}); else if(dir<0&&track.scrollLeft<=2) track.scrollTo({left:track.scrollWidth,behavior:'smooth'}); else track.scrollBy({left:dir*step(),behavior:'smooth'}); };
+    const mark=()=>{const k=idx();[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===k))};
+    track.addEventListener('scroll',()=>requestAnimationFrame(mark),{passive:true}); mark();
+    root.querySelectorAll('.rec-btn').forEach(b=>b.addEventListener('click',()=>{go(+b.dataset.dir);pause(8000)}));
+    track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(1);e.preventDefault()} if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}});
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let hold=0,hover=false; const pause=ms=>{hold=Date.now()+ms};
+    root.addEventListener('mouseenter',()=>hover=true); root.addEventListener('mouseleave',()=>hover=false);
+    root.addEventListener('focusin',()=>pause(10000)); track.addEventListener('touchstart',()=>pause(8000),{passive:true});
+    let visible=false; new IntersectionObserver(es=>es.forEach(e=>visible=e.isIntersecting),{threshold:.3}).observe(root);
+    setInterval(()=>{ if(visible&&!hover&&Date.now()>hold&&!document.hidden) go(1); },4500);
+  });
 })();
