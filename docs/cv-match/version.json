@@ -1,8 +1,8 @@
 {
-  "latest": "1.3.0",
+  "latest": "2.1.0",
   "min": "1.0.0",
   "notes": {
-    "en": "Job reminders, share jobs to the app, colours, cover letter tones, CV length check and backup.",
-    "ar": "تذكيرات للتقديمات، مشاركة الوظايف للتطبيق، ألوان، أسلوب للخطاب، فحص طول الـ CV، ونسخة احتياطية."
+    "en": "New: job search in the Gulf, Egypt, Europe and remote, plus interview prep, emails, reminders and a fixed Arabic CV.",
+    "ar": "جديد: البحث عن وظايف في الخليج ومصر وأوروبا وعن بُعد، وتحضير للمقابلة وإيميلات وتذكيرات، وإصلاح الـ CV العربي."
   }
 }
